@@ -31,12 +31,12 @@ proxy.ts                  Redirige "/" al idioma del navegador
 
 ## Identidad
 
-Marca **AZIM** (Admin Zaid Ibáñez Martínez). Paleta carmesí sobre carbón/marfil, Space Grotesk + Inter + Share Tech Mono. Los vectores del logotipo viven en `public/marca/assets/`.
+Marca **AZIM** (Admin Zaid Ibáñez Martínez), dark-only, según el brandbook definitivo: Carbón `#130B0D`, Superficie `#1E1316`, Línea `#3A2429`, Carmesí `#E8455F`, Rosa pálido `#F4B6C2`, Marfil `#F3E9EA`. Space Grotesk 700 + Inter 400 + Share Tech Mono. Los vectores del logotipo viven en `public/marca/assets/`.
 
 ## Manuales de marca
 
-- `/marca/index.html` — manual de marca definitivo (v1.0).
-- `/marca/brandbook.pdf` — misma versión en PDF.
+- `/marca/index.html` — entrada al manual definitivo (redirige al brandbook).
+- `/marca/brandbook.html` y `/marca/brandbook.pdf` — brandbook definitivo, sin modificaciones.
 - `/marca/assets/` — logotipo AZIM, versión clara e icono AZ en SVG.
 - `/marca/assets/` — símbolo en SVG (color y monocromo).
 

@@ -17,16 +17,10 @@ const mono = Share_Tech_Mono({
   weight: "400",
 });
 
-// Aplica el tema guardado (o el del sistema) antes de pintar, para evitar el destello.
-const themeScript = `try{document.documentElement.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark")}catch(e){}`;
-
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: [
-    { media: "(prefers-color-scheme: dark)", color: "#1f0800" },
-    { media: "(prefers-color-scheme: light)", color: "#f3e9ea" },
-  ],
+  themeColor: "#130b0d",
 };
 
 export function generateStaticParams() {
@@ -74,9 +68,6 @@ export default async function RootLayout({
       suppressHydrationWarning
       className={`${display.variable} ${body.variable} ${mono.variable}`}
     >
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
-      </head>
       <body>
         <a className="skip" href="#main">
           {lang === "es" ? "Saltar al contenido" : "Skip to content"}
