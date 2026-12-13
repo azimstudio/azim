@@ -1,4 +1,5 @@
 import Image from "next/image";
+import ThemeToggle from "./theme-toggle";
 import type { Dict, Locale } from "./content";
 
 const sections = [
@@ -35,6 +36,7 @@ export function Header({ lang, t }: { lang: Locale; t: Dict }) {
         </nav>
 
         <div className="actions">
+          <ThemeToggle label={t.nav.theme} />
           <a className="lang" href={lang === "es" ? "/en" : "/es"} aria-label={t.nav.lang}>
             {lang === "es" ? "EN" : "ES"}
           </a>

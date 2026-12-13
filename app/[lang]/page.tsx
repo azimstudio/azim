@@ -65,7 +65,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       {/* About */}
       <section id="about" aria-labelledby="about-title">
         <div className="section-head">
-          <span className="section-num">01</span>
+          <span className="section-num">[01]</span>
           <h2 id="about-title">{t.about.title}</h2>
         </div>
         <div className="about-grid">
@@ -89,7 +89,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       {/* Timeline */}
       <section id="timeline" aria-labelledby="timeline-title">
         <div className="section-head">
-          <span className="section-num">02</span>
+          <span className="section-num">[02]</span>
           <h2 id="timeline-title">{t.timeline.title}</h2>
         </div>
         <p className="section-lead">{t.timeline.lead}</p>
@@ -114,13 +114,14 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       {/* Projects */}
       <section id="projects" aria-labelledby="projects-title">
         <div className="section-head">
-          <span className="section-num">03</span>
+          <span className="section-num">[03]</span>
           <h2 id="projects-title">{t.projects.title}</h2>
         </div>
         <p className="section-lead">{t.projects.lead}</p>
         <div className="grid">
-          {t.projects.items.map((p) => (
+          {t.projects.items.map((p, i) => (
             <article className="card" key={p.title}>
+              <span className="card-index">[{String(i + 1).padStart(2, "0")}]</span>
               <div className="card-top">
                 <h3>{p.title}</h3>
                 <span className="period">{p.period}</span>
@@ -147,7 +148,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       {/* Skills */}
       <section id="skills" aria-labelledby="skills-title">
         <div className="section-head">
-          <span className="section-num">04</span>
+          <span className="section-num">[04]</span>
           <h2 id="skills-title">{t.skills.title}</h2>
         </div>
         <p className="section-lead">{t.skills.lead}</p>
@@ -168,7 +169,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       {/* Contact */}
       <section id="contact" aria-labelledby="contact-title">
         <div className="section-head">
-          <span className="section-num">05</span>
+          <span className="section-num">[05]</span>
           <h2 id="contact-title">{t.contact.title}</h2>
         </div>
         <p className="section-lead">{t.contact.lead}</p>

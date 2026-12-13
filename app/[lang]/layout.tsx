@@ -17,10 +17,15 @@ const mono = Share_Tech_Mono({
   weight: "400",
 });
 
+const themeScript = `try{var t=new URLSearchParams(location.search).get("theme");if(t==="light"||t==="dark")localStorage.setItem("theme",t);document.documentElement.dataset.theme=localStorage.getItem("theme")||"dark"}catch(e){}`;
+
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#130b0d",
+  themeColor: [
+    { media: "(prefers-color-scheme: dark)", color: "#130b0d" },
+    { media: "(prefers-color-scheme: light)", color: "#f3e9ea" },
+  ],
 };
 
 export function generateStaticParams() {
@@ -68,6 +73,9 @@ export default async function RootLayout({
       suppressHydrationWarning
       className={`${display.variable} ${body.variable} ${mono.variable}`}
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body>
         <a className="skip" href="#main">
           {lang === "es" ? "Saltar al contenido" : "Skip to content"}

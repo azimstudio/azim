@@ -8,6 +8,7 @@
   --accent: #e8455f;
   --accent-ink: #130b0d;
   --pink: #f4b6c2;
+  --scan: rgba(255, 255, 255, 0.03);
   --header-bg: rgba(19, 11, 13, 0.86);
   --stack-display: var(--font-display), sans-serif;
   --stack-body: var(--font-body), system-ui, sans-serif;
@@ -19,6 +20,21 @@
   --radius-box: 16px;
   color-scheme: dark;
 }
+
+[data-theme="light"] {
+  --bg: #f3e9ea;
+  --bg-soft: #faf9f5;
+  --fg: #130b0d;
+  --muted: #6b6a68;
+  --line: rgba(19, 11, 13, 0.2);
+  --accent: #c8304a;
+  --accent-ink: #f3e9ea;
+  --pink: #e8455f;
+  --scan: rgba(19, 11, 13, 0.035);
+  --header-bg: rgba(243, 233, 234, 0.9);
+  color-scheme: light;
+}
+
 
 
 
@@ -167,6 +183,13 @@ a {
 
 
 
+
+.icon-moon { display: none; }
+
+[data-theme="light"] .icon-sun { display: none; }
+
+[data-theme="light"] .icon-moon { display: block; }
+
 .lang {
   font-family: var(--stack-mono);
   font-size: 11.5px;
@@ -182,7 +205,52 @@ a {
 /* Hero */
 
 .hero {
-  padding: 84px 0 72px;
+  position: relative;
+  margin: 26px 0 0;
+  padding: 46px 42px 42px;
+  border: 1px solid var(--line);
+  background: var(--bg-soft);
+  overflow: hidden;
+}
+
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Scanlines sutiles, como el brandbook */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: repeating-linear-gradient(
+    0deg,
+    var(--scan) 0px,
+    var(--scan) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+}
+
+/* Corchetes en las esquinas */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background:
+    linear-gradient(var(--accent), var(--accent)) left top / 18px 1px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) left top / 1px 18px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) right top / 18px 1px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) right top / 1px 18px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) left bottom / 18px 1px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) left bottom / 1px 18px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) right bottom / 18px 1px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) right bottom / 1px 18px no-repeat;
+  opacity: 0.85;
 }
 
 .strata {
@@ -225,6 +293,10 @@ a {
   text-transform: uppercase;
   color: var(--accent);
   margin: 0 0 14px;
+}
+
+.eyebrow::before {
+  content: "// ";
 }
 
 h1 {
@@ -471,6 +543,13 @@ h2 {
   transform: translateY(-2px);
 }
 
+.card-index {
+  font-family: var(--stack-mono);
+  font-size: 9.5px;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+}
+
 .card-top {
   display: flex;
   justify-content: space-between;
@@ -691,7 +770,7 @@ h2 {
     grid-template-columns: 1fr;
   }
   .hero {
-    padding: 60px 0 52px;
+    padding: 28px 20px 26px;
   }
   section {
     padding: 52px 0;
