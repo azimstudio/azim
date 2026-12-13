@@ -1,0 +1,51 @@
+import ThemeToggle from "./theme-toggle";
+import type { Dict, Locale } from "./content";
+
+const sections = [
+  { id: "about", key: "about" },
+  { id: "timeline", key: "timeline" },
+  { id: "projects", key: "projects" },
+  { id: "skills", key: "skills" },
+  { id: "contact", key: "contact" },
+] as const;
+
+export function Header({ lang, t }: { lang: Locale; t: Dict }) {
+  return (
+    <header className="site-header">
+      <div className="wrap header-inner">
+        <a className="brand" href={`/${lang}`} aria-label={t.nav.home}>
+          <span className="brand-mark" aria-hidden="true">
+            AZ
+          </span>
+          <span className="brand-name">Admin Zaid</span>
+        </a>
+
+        <nav className="links" aria-label="Secciones">
+          {sections.map((s) => (
+            <a key={s.id} href={`#${s.id}`}>
+              {t.nav[s.key]}
+            </a>
+          ))}
+        </nav>
+
+        <div className="actions">
+          <ThemeToggle label={t.nav.theme} />
+          <a className="lang" href={lang === "es" ? "/en" : "/es"} aria-label={t.nav.lang}>
+            {lang === "es" ? "EN" : "ES"}
+          </a>
+        </div>
+      </div>
+    </header>
+  );
+}
+
+export function Footer({ t }: { t: Dict }) {
+  return (
+    <footer className="site-footer">
+      <div className="wrap footer-inner">
+        <span>© 2026 {t.footer}</span>
+        <span className="mono">{t.contact.location}</span>
+      </div>
+    </footer>
+  );
+}
