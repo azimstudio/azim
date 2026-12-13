@@ -1,3 +1,4 @@
+import Image from "next/image";
 import ThemeToggle from "./theme-toggle";
 import type { Dict, Locale } from "./content";
 
@@ -14,10 +15,16 @@ export function Header({ lang, t }: { lang: Locale; t: Dict }) {
     <header className="site-header">
       <div className="wrap header-inner">
         <a className="brand" href={`/${lang}`} aria-label={t.nav.home}>
-          <span className="brand-mark" aria-hidden="true">
-            AZ
-          </span>
-          <span className="brand-name">Admin Zaid</span>
+          <Image
+            className="brand-icon"
+            src="/marca/assets/icono-az.svg"
+            width={32}
+            height={32}
+            alt=""
+            unoptimized
+            priority
+          />
+          <span className="brand-name">AZIM</span>
         </a>
 
         <nav className="links" aria-label="Secciones">

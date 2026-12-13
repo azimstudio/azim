@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0b0c0d"/>
-  <g fill="#e2ae57">
-    <rect x="10" y="17" width="24" height="4.5" rx="2.25" opacity="0.35"/>
-    <rect x="10" y="23.5" width="29" height="4.5" rx="2.25" opacity="0.5"/>
-    <rect x="10" y="30" width="34" height="4.5" rx="2.25" opacity="0.68"/>
-    <rect x="10" y="36.5" width="39" height="4.5" rx="2.25" opacity="0.85"/>
-    <rect x="10" y="43" width="44" height="4.5" rx="2.25"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Icono AZ"><rect width="256" height="256" rx="40" fill="#130B0D"/><g transform="translate(45.2 93) scale(1.15)"><g fill="none" stroke-width="8" stroke-linejoin="miter" stroke-miterlimit="4"><path d="M14 0H0V64H14" stroke="#E8455F"/><path d="M0 64L14 0H26L40 64M5 42H35" transform="translate(32 0)" stroke="#F3E9EA"/><path d="M0 0H40L0 64H40" transform="translate(90 0)" stroke="#F3E9EA"/><path d="M0 0H14V64H0" transform="translate(130 0)" stroke="#E8455F"/></g></g></svg>
