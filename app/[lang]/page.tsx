@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { content, hasLocale } from "./content";
+import TypeLine from "./type-line";
 
 export default async function Page({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
@@ -41,10 +42,10 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           <span />
           <span />
         </div>
-        <p className="eyebrow">{t.hero.eyebrow}</p>
-        <h1>{t.hero.name}</h1>
-        <p className="role">{t.hero.role}</p>
-        <p className="tagline">{t.hero.tagline}</p>
+        <p className="eyebrow"><TypeLine text={`// ${t.hero.eyebrow}`} speed={16} delay={120} /></p>
+        <h1><TypeLine text={t.hero.name} speed={15} delay={420} /></h1>
+        <p className="role"><TypeLine text={t.hero.role} speed={18} delay={900} /></p>
+        <p className="tagline"><TypeLine text={t.hero.tagline} speed={20} delay={1450} caret /></p>
         <p className="lead">{t.hero.lead}</p>
 
         <div className="hero-cta">
