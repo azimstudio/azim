@@ -29,7 +29,7 @@ const es = {
   hero: {
     eyebrow: "Ciencia de datos · Desarrollo de software",
     name: "Admin Zaid Ibáñez Martínez",
-    role: "Científico de datos · Desarrollador de software",
+    role: "Desarrollador de software · Ciencia de datos",
     tagline: "Del fósil al píxel.",
     lead: "Estudiante de Física en la UNAM. Realizo mi servicio social como desarrollador en el laboratorio de inteligencia artificial en paleontología del Instituto de Geología. Me interesan los datos, el software y la visualización 3D.",
     ctaProjects: "Ver proyectos",
@@ -204,7 +204,7 @@ const en: typeof es = {
   hero: {
     eyebrow: "Data science · Software development",
     name: "Admin Zaid Ibáñez Martínez",
-    role: "Data scientist · Software developer",
+    role: "Software developer · Data science",
     tagline: "From fossil to pixel.",
     lead: "Physics student at UNAM. I am completing my social service as a developer at the artificial intelligence in paleontology laboratory of the Institute of Geology. I am interested in data, software and 3D visualization.",
     ctaProjects: "View projects",

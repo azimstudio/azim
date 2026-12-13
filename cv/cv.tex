@@ -1,0 +1,122 @@
+% CV — Admin Zaid Ibáñez Martínez
+% Compilar con: latexmk -lualatex cv.tex
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noquoting]{babel}
+\usepackage[scaled=0.96]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[a4paper,left=1.45cm,right=1.45cm,top=1.15cm,bottom=1.0cm]{geometry}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+
+% ---------- Color ----------
+\definecolor{ink}{HTML}{141517}
+\definecolor{mut}{HTML}{5D636B}
+\definecolor{rule}{HTML}{C9CCD1}
+
+\color{ink}
+
+% ---------- Secciones ----------
+\titleformat{\section}
+  {\normalfont\bfseries\fontsize{10.2}{12}\selectfont}
+  {}{0pt}{}[\vspace{-3pt}{\color{rule}\rule{\linewidth}{0.5pt}}]
+\titlespacing*{\section}{0pt}{7pt}{3pt}
+
+% ---------- Utilidades ----------
+\newcommand{\sep}{\,\textcolor[HTML]{8A9097}{·}\,}
+\newcommand{\dates}[1]{{\color{mut}\footnotesize #1}}
+\newcommand{\role}[4]{%
+  \noindent{\bfseries #1}\hfill\dates{#4}\\
+  {\color{mut}#2\sep#3}\par\vspace{1.5pt}%
+}
+\newcommand{\itemsepcompact}{\setlength{\itemsep}{0.5pt}\setlength{\parskip}{0pt}\setlength{\topsep}{1.5pt}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\pagestyle{empty}
+
+\begin{document}
+
+% ================= CABECERA =================
+\begin{center}
+  {\sffamily\bfseries\fontsize{23}{25}\selectfont Admin Zaid Ibáñez Martínez}\\[3pt]
+  {\fontsize{10.8}{13}\selectfont\color{mut} Desarrollador de software \sep Ciencia de datos \sep Software científico}\\[4pt]
+  {\footnotesize
+    Ciudad de México \sep
+    \href{mailto:zaidibanez@gmail.com}{zaidibanez@gmail.com} \sep
+    \href{https://www.linkedin.com/in/zaid-iba\%C3\%B1ez-00a29b20b/}{linkedin.com/in/zaid-ibañez} \sep
+    \href{https://github.com/azim02cuco}{github.com/azim02cuco}
+  }
+\end{center}
+
+\vspace{-4pt}
+
+% ================= PERFIL =================
+\section{PERFIL}
+Estudiante de Física en la UNAM y desarrollador de software con experiencia en sistemas de producción de misión crítica y en software científico. Construí una aplicación web de facturación para el Metro de la Ciudad de México y soy primer autor de Paleo-Mesh, un visor web de fósiles en 3D. Trabajo con Python, SQL y TypeScript, y aplico ciencia de datos y aprendizaje automático a problemas científicos.
+
+% ================= EXPERIENCIA =================
+\section{EXPERIENCIA}
+
+\role{Desarrollador · servicio social}{Laboratorio de Inteligencia Artificial en Paleontología}{Instituto de Geología, UNAM}{2026 -- presente}
+\begin{itemize}[leftmargin=1.1em,label=\textbullet]\itemsepcompact
+  \item Desarrollo del sitio institucional bilingüe (Next.js 16, React 19, TypeScript) y de herramientas de software científico.
+  \item Primer autor de Paleo-Mesh: visor web de mallas 3D con biblioteca digital y metadatos paleontológicos (Three.js, Supabase, AWS S3).
+  \item Colaboración en PaleoVox (Python, Open3D) para el aumento de datos tafonómico.
+\end{itemize}
+
+\vspace{2pt}
+
+\role{Desarrollador de Software}{Sistema de Transporte Colectivo Metro}{Ciudad de México}{dic. 2022 -- mar. 2023}
+\begin{itemize}[leftmargin=1.1em,label=\textbullet]\itemsepcompact
+  \item Aplicación web de facturación de alto tráfico (HTML, CSS, JavaScript, JSP, SQL) integrada al sistema operativo del Metro.
+  \item Optimización de flujos de usuario y de tiempos de respuesta en procesos críticos.
+  \item Mitigación de vulnerabilidades en autenticación y acceso a la base de datos; entregas dentro de plazo en producción de misión crítica.
+\end{itemize}
+
+% ================= PROYECTOS =================
+\section{PROYECTOS}
+
+\role{Paleo-Mesh}{Primer autor}{Next.js, Three.js, Supabase, AWS S3}{2026}
+Visor web de mallas 3D para fósiles con biblioteca digital: carga, rotación, cortes y metadatos sin instalar software.
+\href{https://github.com/PaleoVox/PaleoMesh}{\footnotesize\color{mut}github.com/PaleoVox/PaleoMesh}
+
+\vspace{3pt}
+
+\role{Predicción de enfermedad cardíaca}{Ciencia de datos}{Python, scikit-learn, XGBoost}{2025}
+Clasificación con el dataset clínico de la UCI (303 pacientes, 13 variables): análisis exploratorio, regresión logística, árbol de decisión, random forest y XGBoost con GridSearchCV; evaluación con F1, AUC-ROC y sensibilidad.
+\href{https://github.com/azim02cuco/Proyecto-Prediccion-Cardiaca}{\footnotesize\color{mut}github.com/azim02cuco/Proyecto-Prediccion-Cardiaca}
+
+\vspace{3pt}
+
+\role{PaleoVox}{Colaborador}{Python, Open3D, NumPy}{2026}
+Backend de aumento de datos tafonómico: convierte mallas en vóxeles, aplica daño (compactación, erosión, rotación, fractura) y reconstruye la geometría.
+
+% ================= EDUCACIÓN =================
+\section{EDUCACIÓN}
+
+\role{Licenciatura en Física}{Facultad de Ciencias}{UNAM}{2021 -- actualidad}
+\vspace{1pt}
+\role{Applied Data Science with Python}{University of Michigan}{Programa especializado}{2024}
+
+% ================= HABILIDADES =================
+\section{HABILIDADES}
+\begin{itemize}[leftmargin=0pt,label={},itemsep=1pt,topsep=0pt]
+  \item \textbf{Lenguajes:} Python, SQL, TypeScript/JavaScript, HTML/CSS.
+  \item \textbf{Datos y ML:} pandas, NumPy, scikit-learn, XGBoost, matplotlib, Jupyter.
+  \item \textbf{Web:} Next.js, React, JSP, REST APIs.
+  \item \textbf{Bases de datos:} MySQL, SQLite.
+  \item \textbf{Herramientas:} Git, Linux, \LaTeX.
+\end{itemize}
+
+% ================= IDIOMAS =================
+\section{IDIOMAS}
+Español nativo \sep Inglés B2 \sep Francés A2.
+
+\end{document}
