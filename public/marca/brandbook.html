@@ -305,6 +305,64 @@
   html[data-skin="swiss"] .cover .bars span { background: var(--bb-accent); }
   html[data-skin="swiss"] section { border-top: 2px solid var(--bb-ink); }
 
+
+  html[data-skin="academic"] {
+    --bb-cover: #1b2430;
+    --bb-cover-ink: #f7f5ef;
+    --bb-cover-muted: #b9c2cf;
+    --bb-page: #fbfaf7;
+    --bb-surface: #ffffff;
+    --bb-ink: #1b2430;
+    --bb-muted: #5b6675;
+    --bb-line: rgba(27, 36, 48, 0.16);
+    --bb-accent: #2f4f7a;
+    --bb-accent-deep: #2f4f7a;
+    --bb-display: 'Fraunces', serif;
+    --bb-body: 'Inter', sans-serif;
+    --bb-radius: 0;
+  }
+  html[data-skin="academic"] .cover h1 { font-weight: 600; }
+  html[data-skin="academic"] h2 { font-weight: 600; }
+  html[data-skin="academic"] section { border-top: 1px solid var(--bb-line); }
+
+  html[data-skin="geo"] {
+    --bb-cover: #241f18;
+    --bb-cover-ink: #efe9dd;
+    --bb-cover-muted: #b9ab93;
+    --bb-page: #efe9dd;
+    --bb-surface: #f7f2e8;
+    --bb-ink: #241f18;
+    --bb-muted: #6b6154;
+    --bb-line: rgba(60, 45, 25, 0.18);
+    --bb-accent: #a8642f;
+    --bb-accent-deep: #a8642f;
+    --bb-display: 'Space Grotesk', sans-serif;
+    --bb-body: 'Inter', sans-serif;
+    --bb-radius: 4px;
+  }
+  html[data-skin="geo"] .cover .bars span { height: 6px; }
+  html[data-skin="geo"] section { border-top-width: 2px; }
+
+  html[data-skin="brutal"] {
+    --bb-cover: #111111;
+    --bb-cover-ink: #f5f5f0;
+    --bb-cover-muted: #a3a3a3;
+    --bb-page: #f5f5f0;
+    --bb-surface: #f5f5f0;
+    --bb-ink: #111111;
+    --bb-muted: #444444;
+    --bb-line: #111111;
+    --bb-accent: #e2431f;
+    --bb-accent-deep: #e2431f;
+    --bb-display: 'Inter', sans-serif;
+    --bb-body: 'Inter', sans-serif;
+    --bb-radius: 0;
+  }
+  html[data-skin="brutal"] .cover h1 { text-transform: uppercase; font-weight: 800; letter-spacing: -.04em; }
+  html[data-skin="brutal"] h2 { text-transform: uppercase; font-weight: 800; }
+  html[data-skin="brutal"] section { border-top: 3px solid var(--bb-ink); }
+  html[data-skin="brutal"] .card { border: 2px solid var(--bb-ink); box-shadow: 4px 4px 0 var(--bb-ink); }
+
   @media print {
     @page { size: A4; margin: 14mm 16mm; }
     body { background: #fff; }
@@ -613,9 +671,9 @@
   (function () {
     var params = new URLSearchParams(location.search);
     var skin = params.get("skin") || "editorial";
-    if (["editorial", "console", "specimen", "swiss"].indexOf(skin) < 0) skin = "editorial";
+    if (["editorial", "console", "specimen", "swiss", "academic", "geo", "brutal"].indexOf(skin) < 0) skin = "editorial";
     document.documentElement.dataset.skin = skin;
-    var names = { editorial: "Editorial", console: "Consola", specimen: "Espécimen", swiss: "Suizo" };
+    var names = { editorial: "Editorial", console: "Consola", specimen: "Espécimen", swiss: "Suizo", academic: "Académico", geo: "Geológico", brutal: "Brutal" };
     var tag = document.getElementById("skin-name");
     if (tag) tag.textContent = names[skin];
   })();

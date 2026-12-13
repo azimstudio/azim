@@ -25,7 +25,7 @@ const serif = Fraunces({
 });
 
 // Aplica el tema guardado (o el del sistema) antes de pintar, para evitar el destello.
-const themeScript = `try{var d=document.documentElement;var u=new URLSearchParams(location.search);var q=u.get("palette");if(q&&["amber","blue","slate","red","green","violet","cyan","terracotta"].indexOf(q)>=0)localStorage.setItem("palette",q);var k=u.get("skin");if(k&&["editorial","console","specimen","swiss"].indexOf(k)>=0){localStorage.setItem("skin",k);if(!q){var r={console:"blue",specimen:"red",swiss:"red"}[k];if(r)localStorage.setItem("palette",r)}}var s=localStorage.getItem("skin")||"editorial";var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");if(s==="console")t="dark";if(s==="specimen"||s==="swiss")t="light";d.dataset.theme=t;d.dataset.skin=s;d.dataset.palette=localStorage.getItem("palette")||"amber"}catch(e){}`;
+const themeScript = `try{var d=document.documentElement;var u=new URLSearchParams(location.search);var q=u.get("palette");if(q&&["amber","blue","slate","red","green","violet","cyan","terracotta"].indexOf(q)>=0)localStorage.setItem("palette",q);var k=u.get("skin");if(k&&["editorial","console","specimen","swiss","academic","geo","brutal"].indexOf(k)>=0){localStorage.setItem("skin",k);if(!q){var r={console:"blue",specimen:"red",swiss:"red",academic:"blue",geo:"terracotta",brutal:"red"}[k];if(r)localStorage.setItem("palette",r)}}var s=localStorage.getItem("skin")||"editorial";var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");d.dataset.theme=t;d.dataset.skin=s;d.dataset.palette=localStorage.getItem("palette")||"amber"}catch(e){}`;
 
 export const viewport: Viewport = {
   width: "device-width",

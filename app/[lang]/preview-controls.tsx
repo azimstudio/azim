@@ -4,14 +4,16 @@ type Skin = {
   id: string;
   label: string;
   palette?: string;
-  theme?: "dark" | "light";
 };
 
 const skins: Skin[] = [
   { id: "editorial", label: "Editorial" },
-  { id: "console", label: "Consola", palette: "blue", theme: "dark" },
-  { id: "specimen", label: "Espécimen", palette: "red", theme: "light" },
-  { id: "swiss", label: "Suizo", palette: "red", theme: "light" },
+  { id: "console", label: "Consola", palette: "blue" },
+  { id: "specimen", label: "Espécimen", palette: "red" },
+  { id: "swiss", label: "Suizo", palette: "red" },
+  { id: "academic", label: "Académico", palette: "blue" },
+  { id: "geo", label: "Geológico", palette: "terracotta" },
+  { id: "brutal", label: "Brutal", palette: "red" },
 ];
 
 const palettes = [
@@ -32,10 +34,6 @@ function applySkin(skin: Skin) {
   if (skin.palette) {
     root.dataset.palette = skin.palette;
     localStorage.setItem("palette", skin.palette);
-  }
-  if (skin.theme) {
-    root.dataset.theme = skin.theme;
-    localStorage.setItem("theme", skin.theme);
   }
 }
 
