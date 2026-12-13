@@ -17,6 +17,8 @@ const mono = Share_Tech_Mono({
   weight: "400",
 });
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://azimstudio.dev";
+
 const themeScript = `try{var t=new URLSearchParams(location.search).get("theme");if(t==="light"||t==="dark")localStorage.setItem("theme",t);document.documentElement.dataset.theme=localStorage.getItem("theme")||"dark"}catch(e){}`;
 
 export const viewport: Viewport = {
@@ -41,7 +43,7 @@ export async function generateMetadata({
   if (!hasLocale(lang)) return {};
   const t = content[lang];
   return {
-    metadataBase: new URL("https://azimstudio.dev"),
+    metadataBase: new URL(siteUrl),
     title: t.meta.title,
     description: t.meta.description,
     alternates: {

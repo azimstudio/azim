@@ -7,6 +7,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   const t = content[lang];
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://azimstudio.dev";
 
   const personSchema = {
     "@context": "https://schema.org",
@@ -23,7 +24,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       "Visualización 3D",
       "Desarrollo web",
     ],
-    url: `https://azimstudio.dev/${lang}`,
+    url: `${siteUrl}/${lang}`,
     sameAs: t.contact.links.map((l) => l.href),
   };
 
