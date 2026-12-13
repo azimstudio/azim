@@ -120,7 +120,7 @@ const es = {
         description:
           "Clasificación para diagnóstico cardíaco con el dataset clínico de la UCI (303 pacientes, 13 variables). Comparación de regresión logística, árbol de decisión, random forest y XGBoost con GridSearchCV.",
         stack: ["Python", "pandas", "scikit-learn", "XGBoost", "matplotlib"],
-        link: { label: "Ver repositorio", href: "https://github.com/azim02cuco/Proyecto-Prediccion-Cardiaca" },
+        link: { label: "Ver repositorio", href: "https://github.com/azimstudio/Proyecto-Prediccion-Cardiaca" },
       },
       {
         title: "Facturación del Metro",
@@ -174,7 +174,7 @@ const es = {
     email: "zaidibanez@gmail.com",
     location: "Ciudad de México",
     links: [
-      { label: "GitHub", href: "https://github.com/azim02cuco" },
+      { label: "GitHub", href: "https://github.com/azimstudio" },
       { label: "LinkedIn", href: "https://www.linkedin.com/in/zaid-iba%C3%B1ez-00a29b20b/" },
     ],
     cv: { label: "Descargar CV", href: "/cv/admin-zaid-ibanez-cv.pdf" },
@@ -294,7 +294,7 @@ const en: typeof es = {
         description:
           "Classification for heart disease diagnosis using the UCI clinical dataset (303 patients, 13 variables). Compared logistic regression, decision tree, random forest and XGBoost with GridSearchCV.",
         stack: ["Python", "pandas", "scikit-learn", "XGBoost", "matplotlib"],
-        link: { label: "View repository", href: "https://github.com/azim02cuco/Proyecto-Prediccion-Cardiaca" },
+        link: { label: "View repository", href: "https://github.com/azimstudio/Proyecto-Prediccion-Cardiaca" },
       },
       {
         title: "Metro billing system",
@@ -348,7 +348,7 @@ const en: typeof es = {
     email: "zaidibanez@gmail.com",
     location: "Mexico City",
     links: [
-      { label: "GitHub", href: "https://github.com/azim02cuco" },
+      { label: "GitHub", href: "https://github.com/azimstudio" },
       { label: "LinkedIn", href: "https://www.linkedin.com/in/zaid-iba%C3%B1ez-00a29b20b/" },
     ],
     cv: { label: "Download CV", href: "/cv/admin-zaid-ibanez-cv.pdf" },

@@ -23,7 +23,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       "Visualización 3D",
       "Desarrollo web",
     ],
-    url: `https://adminzaid.dev/${lang}`,
+    url: `https://azimstudio.dev/${lang}`,
     sameAs: t.contact.links.map((l) => l.href),
   };
 

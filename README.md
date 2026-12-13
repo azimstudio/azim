@@ -1,4 +1,4 @@
-# adminzaid.dev
+# azimstudio.dev
 
 Sitio personal de **Admin Zaid Ibañez Martínez** — desarrollo de software científico y paleontología computacional.
 
@@ -53,8 +53,8 @@ Marca **AZIM** (Admin Zaid Ibáñez Martínez), dark-only, según el brandbook d
 - [x] Confirmar fechas de la trayectoria con el CV.
 - [ ] Verificar el rol en cada proyecto (PaleoVox, Paleo-CNN, sitio del laboratorio).
 - [ ] Decidir si el CV publicado conserva el teléfono o se sube una versión sin datos de contacto.
-- [ ] Renombrar GitHub `azim02cuco` → `adminzaid` y actualizar el enlace.
-- [ ] Comprar el dominio y actualizar `metadataBase`.
+- [x] Renombrar GitHub `azim02cuco` → `azimstudio` y actualizar el enlace.
+- [ ] Comprar `azimstudio.dev` y confirmar `metadataBase`.
 - [ ] Desplegar en Vercel.
 
 ## Convenciones

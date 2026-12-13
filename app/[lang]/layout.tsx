@@ -41,7 +41,7 @@ export async function generateMetadata({
   if (!hasLocale(lang)) return {};
   const t = content[lang];
   return {
-    metadataBase: new URL("https://adminzaid.dev"),
+    metadataBase: new URL("https://azimstudio.dev"),
     title: t.meta.title,
     description: t.meta.description,
     alternates: {
