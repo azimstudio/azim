@@ -37,10 +37,11 @@ proxy.ts                  Redirige "/" al idioma del navegador
 
 ## Pendientes antes de publicar
 
-- [ ] Añadir LinkedIn en `contact.links`.
-- [ ] Subir el CV a `public/cv.pdf` y definir `contact.cv` (hoy está en `null` y el botón no aparece).
-- [ ] Confirmar fechas de la trayectoria y el periodo de Paleo-Mesh.
+- [x] Añadir LinkedIn en `contact.links`.
+- [x] Subir el CV a `public/cv/` y activar `contact.cv`.
+- [x] Confirmar fechas de la trayectoria con el CV.
 - [ ] Verificar el rol en cada proyecto (PaleoVox, Paleo-CNN, sitio del laboratorio).
+- [ ] Decidir si el CV publicado conserva el teléfono o se sube una versión sin datos de contacto.
 - [ ] Renombrar GitHub `azim02cuco` → `adminzaid` y actualizar el enlace.
 - [ ] Comprar el dominio y actualizar `metadataBase`.
 - [ ] Desplegar en Vercel.

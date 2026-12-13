@@ -9,11 +9,18 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
   const personSchema = {
     "@context": "https://schema.org",
     "@type": "Person",
-    name: "Admin Zaid Ibañez Martínez",
+    name: "Admin Zaid Ibáñez Martínez",
     jobTitle: t.hero.role,
     email: `mailto:${t.contact.email}`,
     affiliation: { "@type": "Organization", name: "Instituto de Geología, UNAM" },
-    knowsAbout: ["Paleontología computacional", "Visualización 3D", "Desarrollo web"],
+    alumniOf: { "@type": "CollegeOrUniversity", name: "Universidad Nacional Autónoma de México" },
+    knowsAbout: [
+      "Ciencia de datos",
+      "Aprendizaje automático",
+      "Paleontología computacional",
+      "Visualización 3D",
+      "Desarrollo web",
+    ],
     url: `https://adminzaid.dev/${lang}`,
     sameAs: t.contact.links.map((l) => l.href),
   };

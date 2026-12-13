@@ -1,6 +1,5 @@
 // Textos del sitio en ES/EN.
-// Datos verificados: nombre, correo institucional, formación y proyectos del Instituto de Geología.
-// Los campos marcados con TODO deben completarse con el CV/LinkedIn antes de publicar.
+// Fuente: CV de Admin Zaid Ibáñez Martínez (dic. 2026) + sitio del laboratorio.
 
 export const locales = ["es", "en"] as const;
 export type Locale = (typeof locales)[number];
@@ -11,9 +10,9 @@ export function hasLocale(value: string): value is Locale {
 
 const es = {
   meta: {
-    title: "Admin Zaid Ibañez Martínez · Software científico",
+    title: "Admin Zaid Ibáñez Martínez · Ciencia de datos y software científico",
     description:
-      "Estudiante de Física en la UNAM. Desarrollo herramientas para digitalizar, visualizar y analizar fósiles en 3D.",
+      "Físico en formación por la UNAM. Ciencia de datos, desarrollo de software y visualización 3D para paleontología.",
   },
   nav: {
     about: "Sobre mí",
@@ -26,11 +25,11 @@ const es = {
     lang: "Ver en inglés",
   },
   hero: {
-    eyebrow: "Paleontología computacional",
-    name: "Admin Zaid Ibañez Martínez",
-    role: "Desarrollador de software científico",
+    eyebrow: "Ciencia de datos · Paleontología computacional",
+    name: "Admin Zaid Ibáñez Martínez",
+    role: "Científico de datos · Desarrollador de software",
     tagline: "Del fósil al píxel.",
-    lead: "Estudiante de Física en la UNAM. Construyo herramientas abiertas para digitalizar, visualizar y analizar fósiles en 3D.",
+    lead: "Estudiante de Física en la UNAM. Trabajo en la intersección de datos, software y paleontología: desde modelos de machine learning hasta visores de fósiles en 3D.",
     ctaProjects: "Ver proyectos",
     ctaContact: "Contacto",
     location: "Ciudad de México",
@@ -38,16 +37,17 @@ const es = {
   },
   about: {
     title: "Sobre mí",
-    lead: "Física y software al servicio del registro fósil.",
+    lead: "Datos, software y registro fósil.",
     paragraphs: [
       "Estudio la Licenciatura en Física en la Facultad de Ciencias de la UNAM y colaboro en el laboratorio de inteligencia artificial en paleontología del Instituto de Geología, donde desarrollo software científico para el estudio de fósiles en tres dimensiones.",
-      "Mi trabajo combina desarrollo web, procesamiento de mallas 3D y análisis de datos. Me interesa que las herramientas científicas sean accesibles: que cualquier investigador pueda cargar un fósil, explorarlo y descargarlo sin instalar software especializado.",
+      "Antes trabajé como desarrollador de software en el Sistema de Transporte Colectivo Metro de la Ciudad de México, donde construí una aplicación web de facturación integrada al sistema operativo del metro. Me interesa aplicar ciencia de datos y aprendizaje automático a problemas científicos concretos, y que las herramientas sean accesibles para cualquier investigador.",
     ],
     facts: [
-      { label: "Formación", value: "Licenciatura en Física, Facultad de Ciencias, UNAM" },
+      { label: "Formación", value: "Licenciatura en Física, Facultad de Ciencias, UNAM · 2021 – actualidad" },
       { label: "Adscripción", value: "Instituto de Geología, UNAM" },
       { label: "Ubicación", value: "Ciudad de México" },
-      { label: "Correo", value: "zaidibanez@ciencias.unam.mx" },
+      { label: "Correo", value: "zaidibanez@gmail.com" },
+      { label: "Idiomas", value: "Español nativo · Inglés B2 · Francés A2" },
     ],
   },
   timeline: {
@@ -65,18 +65,36 @@ const es = {
         ],
       },
       {
-        period: "En curso",
-        role: "Licenciatura en Física",
-        org: "Facultad de Ciencias",
-        place: "UNAM",
-        bullets: ["Formación en física computacional, análisis de datos y métodos numéricos."],
-      },
-      {
-        period: "2026",
+        period: "2026 — presente",
         role: "Primer autor",
         org: "Paleo-Mesh",
         place: "Proyecto de investigación",
         bullets: ["Visualizador web de mallas 3D para fósiles con biblioteca digital integrada."],
+      },
+      {
+        period: "dic. 2022 — mar. 2023",
+        role: "Desarrollador de software",
+        org: "Sistema de Transporte Colectivo Metro",
+        place: "Ciudad de México",
+        bullets: [
+          "Aplicación web de facturación de alto tráfico en HTML, CSS, JavaScript, JSP y SQL, integrada al sistema operativo del Metro.",
+          "Optimización de flujos de usuario y tiempos de respuesta en procesos críticos.",
+          "Mitigación de vulnerabilidades en autenticación y acceso a la base de datos.",
+        ],
+      },
+      {
+        period: "2021 — actualidad",
+        role: "Licenciatura en Física",
+        org: "Facultad de Ciencias",
+        place: "UNAM",
+        bullets: ["Formación en modelado matemático, física teórica, análisis de datos y simulación computacional."],
+      },
+      {
+        period: "abr. 2024",
+        role: "Certificación",
+        org: "Applied Data Science with Python",
+        place: "University of Michigan",
+        bullets: ["Programa especializado en ciencia de datos aplicada con Python."],
       },
     ],
   },
@@ -93,6 +111,23 @@ const es = {
           "Visualizador web de mallas 3D para fósiles con biblioteca digital integrada: carga, rotación, cortes y metadatos paleontológicos sin instalar software.",
         stack: ["Next.js", "React", "Three.js", "Supabase", "AWS S3"],
         link: { label: "Ver repositorio", href: "https://github.com/PaleoVox/PaleoMesh" },
+      },
+      {
+        title: "Predicción de enfermedad cardíaca",
+        role: "Ciencia de datos · proyecto de curso",
+        period: "2025",
+        description:
+          "Clasificación para diagnóstico cardíaco con el dataset clínico de la UCI (303 pacientes, 13 variables). Comparación de regresión logística, árbol de decisión, random forest y XGBoost con GridSearchCV.",
+        stack: ["Python", "pandas", "scikit-learn", "XGBoost", "matplotlib"],
+        link: { label: "Ver repositorio", href: "https://github.com/azim02cuco/Proyecto-Prediccion-Cardiaca" },
+      },
+      {
+        title: "Facturación del Metro",
+        role: "Desarrollador de software",
+        period: "2022 — 2023",
+        description:
+          "Aplicación web de facturación de alto tráfico en HTML, CSS, JavaScript, JSP y SQL, integrada al sistema operativo del Metro de la Ciudad de México.",
+        stack: ["JavaScript", "JSP", "SQL", "Bootstrap"],
       },
       {
         title: "PaleoVox",
@@ -125,31 +160,32 @@ const es = {
     title: "Herramientas",
     lead: "Lo que uso para construir y analizar.",
     groups: [
-      { title: "Lenguajes", items: ["Python", "TypeScript", "JavaScript", "HTML/CSS"] },
-      { title: "Web", items: ["Next.js", "React", "Vercel"] },
-      { title: "Datos y 3D", items: ["NumPy", "pandas", "Open3D", "Three.js"] },
-      { title: "Entorno", items: ["Git", "Linux", "Jupyter"] },
+      { title: "Lenguajes", items: ["Python", "SQL", "JavaScript", "HTML/CSS"] },
+      { title: "Datos y ML", items: ["pandas", "NumPy", "scikit-learn", "XGBoost", "matplotlib"] },
+      { title: "Web y backend", items: ["Next.js", "React", "JSP", "REST APIs"] },
+      { title: "Bases de datos", items: ["MySQL", "SQLite"] },
+      { title: "Herramientas", items: ["Git", "Jupyter", "LaTeX", "VS Code"] },
     ],
   },
   contact: {
     title: "Contacto",
     lead: "¿Colaboramos? Escríbeme.",
-    email: "zaidibanez@ciencias.unam.mx",
+    email: "zaidibanez@gmail.com",
     location: "Ciudad de México",
     links: [
       { label: "GitHub", href: "https://github.com/azim02cuco" },
-      // TODO: añadir LinkedIn cuando esté listo.
+      { label: "LinkedIn", href: "https://www.linkedin.com/in/zaid-iba%C3%B1ez-00a29b20b/" },
     ],
-    cv: null as null | { label: string; href: string },
+    cv: { label: "Descargar CV", href: "/cv/admin-zaid-ibanez-cv.pdf" },
   },
-  footer: "Admin Zaid Ibañez Martínez",
+  footer: "Admin Zaid Ibáñez Martínez",
 };
 
 const en: typeof es = {
   meta: {
-    title: "Admin Zaid Ibañez Martínez · Scientific software",
+    title: "Admin Zaid Ibáñez Martínez · Data science & scientific software",
     description:
-      "Physics student at UNAM. I build tools to digitize, visualize and analyze fossils in 3D.",
+      "Physics student at UNAM. Data science, software development and 3D visualization for paleontology.",
   },
   nav: {
     about: "About",
@@ -162,11 +198,11 @@ const en: typeof es = {
     lang: "View in Spanish",
   },
   hero: {
-    eyebrow: "Computational paleontology",
-    name: "Admin Zaid Ibañez Martínez",
-    role: "Scientific software developer",
+    eyebrow: "Data science · Computational paleontology",
+    name: "Admin Zaid Ibáñez Martínez",
+    role: "Data scientist · Software developer",
     tagline: "From fossil to pixel.",
-    lead: "Physics student at UNAM. I build open tools to digitize, visualize and analyze fossils in 3D.",
+    lead: "Physics student at UNAM. I work where data, software and paleontology meet: from machine learning models to 3D fossil viewers.",
     ctaProjects: "View projects",
     ctaContact: "Contact",
     location: "Mexico City",
@@ -174,16 +210,17 @@ const en: typeof es = {
   },
   about: {
     title: "About",
-    lead: "Physics and software in the service of the fossil record.",
+    lead: "Data, software and the fossil record.",
     paragraphs: [
       "I am studying Physics at the School of Sciences of UNAM and collaborate at the artificial intelligence in paleontology laboratory of the Institute of Geology, where I build scientific software for the study of fossils in three dimensions.",
-      "My work combines web development, 3D mesh processing and data analysis. I care about making scientific tools accessible: anyone should be able to load a fossil, explore it and download it without installing specialized software.",
+      "Previously I worked as a software developer at the Mexico City Metro (Sistema de Transporte Colectivo), where I built a high-traffic billing web application integrated with the metro's operating system. I am interested in applying data science and machine learning to concrete scientific problems, and in making tools accessible to any researcher.",
     ],
     facts: [
-      { label: "Education", value: "B.Sc. in Physics, School of Sciences, UNAM" },
+      { label: "Education", value: "B.Sc. in Physics, School of Sciences, UNAM · 2021 – present" },
       { label: "Affiliation", value: "Institute of Geology, UNAM" },
       { label: "Location", value: "Mexico City" },
-      { label: "Email", value: "zaidibanez@ciencias.unam.mx" },
+      { label: "Email", value: "zaidibanez@gmail.com" },
+      { label: "Languages", value: "Spanish native · English B2 · French A2" },
     ],
   },
   timeline: {
@@ -201,18 +238,36 @@ const en: typeof es = {
         ],
       },
       {
-        period: "In progress",
-        role: "B.Sc. in Physics",
-        org: "School of Sciences",
-        place: "UNAM",
-        bullets: ["Training in computational physics, data analysis and numerical methods."],
-      },
-      {
-        period: "2026",
+        period: "2026 — present",
         role: "First author",
         org: "Paleo-Mesh",
         place: "Research project",
         bullets: ["Web viewer of 3D fossil meshes with an integrated digital library."],
+      },
+      {
+        period: "Dec 2022 — Mar 2023",
+        role: "Software developer",
+        org: "Mexico City Metro",
+        place: "Mexico City",
+        bullets: [
+          "High-traffic billing web application in HTML, CSS, JavaScript, JSP and SQL, integrated with the Metro's operating system.",
+          "User-flow and response-time optimization in critical processes.",
+          "Mitigation of vulnerabilities in authentication and database access.",
+        ],
+      },
+      {
+        period: "2021 — present",
+        role: "B.Sc. in Physics",
+        org: "School of Sciences",
+        place: "UNAM",
+        bullets: ["Training in mathematical modeling, theoretical physics, data analysis and computational simulation."],
+      },
+      {
+        period: "Apr 2024",
+        role: "Certificate",
+        org: "Applied Data Science with Python",
+        place: "University of Michigan",
+        bullets: ["Specialization in applied data science with Python."],
       },
     ],
   },
@@ -229,6 +284,23 @@ const en: typeof es = {
           "Web viewer for 3D fossil meshes with an integrated digital library: load, rotate, slice and read paleontological metadata without installing software.",
         stack: ["Next.js", "React", "Three.js", "Supabase", "AWS S3"],
         link: { label: "View repository", href: "https://github.com/PaleoVox/PaleoMesh" },
+      },
+      {
+        title: "Heart disease prediction",
+        role: "Data science · course project",
+        period: "2025",
+        description:
+          "Classification for heart disease diagnosis using the UCI clinical dataset (303 patients, 13 variables). Compared logistic regression, decision tree, random forest and XGBoost with GridSearchCV.",
+        stack: ["Python", "pandas", "scikit-learn", "XGBoost", "matplotlib"],
+        link: { label: "View repository", href: "https://github.com/azim02cuco/Proyecto-Prediccion-Cardiaca" },
+      },
+      {
+        title: "Metro billing system",
+        role: "Software developer",
+        period: "2022 — 2023",
+        description:
+          "High-traffic billing web application in HTML, CSS, JavaScript, JSP and SQL, integrated with the Mexico City Metro's operating system.",
+        stack: ["JavaScript", "JSP", "SQL", "Bootstrap"],
       },
       {
         title: "PaleoVox",
@@ -261,21 +333,25 @@ const en: typeof es = {
     title: "Tools",
     lead: "What I use to build and analyze.",
     groups: [
-      { title: "Languages", items: ["Python", "TypeScript", "JavaScript", "HTML/CSS"] },
-      { title: "Web", items: ["Next.js", "React", "Vercel"] },
-      { title: "Data & 3D", items: ["NumPy", "pandas", "Open3D", "Three.js"] },
-      { title: "Environment", items: ["Git", "Linux", "Jupyter"] },
+      { title: "Languages", items: ["Python", "SQL", "JavaScript", "HTML/CSS"] },
+      { title: "Data & ML", items: ["pandas", "NumPy", "scikit-learn", "XGBoost", "matplotlib"] },
+      { title: "Web & backend", items: ["Next.js", "React", "JSP", "REST APIs"] },
+      { title: "Databases", items: ["MySQL", "SQLite"] },
+      { title: "Tools", items: ["Git", "Jupyter", "LaTeX", "VS Code"] },
     ],
   },
   contact: {
     title: "Contact",
     lead: "Shall we collaborate? Write to me.",
-    email: "zaidibanez@ciencias.unam.mx",
+    email: "zaidibanez@gmail.com",
     location: "Mexico City",
-    links: [{ label: "GitHub", href: "https://github.com/azim02cuco" }],
-    cv: null as null | { label: string; href: string },
+    links: [
+      { label: "GitHub", href: "https://github.com/azim02cuco" },
+      { label: "LinkedIn", href: "https://www.linkedin.com/in/zaid-iba%C3%B1ez-00a29b20b/" },
+    ],
+    cv: { label: "Download CV", href: "/cv/admin-zaid-ibanez-cv.pdf" },
   },
-  footer: "Admin Zaid Ibañez Martínez",
+  footer: "Admin Zaid Ibáñez Martínez",
 };
 
 export type Dict = typeof es;
