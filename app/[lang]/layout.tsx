@@ -74,6 +74,9 @@ export default async function RootLayout({
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <noscript>
+          <style>{`.type-live{visibility:visible!important}.type-ghost{visibility:hidden!important}`}</style>
+        </noscript>
       </head>
       <body>
         <a className="skip" href="#main">
