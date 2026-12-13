@@ -87,6 +87,45 @@ a {
   padding: 0 24px;
 }
 
+
+/* Paletas (vista previa) */
+
+html[data-palette="amber"] {
+  --accent: #e2ae57;
+  --accent-ink: #171204;
+}
+html[data-theme="light"][data-palette="amber"] {
+  --accent: #a8731a;
+  --accent-ink: #fffaf0;
+}
+
+html[data-palette="blue"] {
+  --accent: #6c9bff;
+  --accent-ink: #071120;
+}
+html[data-theme="light"][data-palette="blue"] {
+  --accent: #2f5fd0;
+  --accent-ink: #ffffff;
+}
+
+html[data-palette="slate"] {
+  --accent: #a7b0ba;
+  --accent-ink: #10141a;
+}
+html[data-theme="light"][data-palette="slate"] {
+  --accent: #4b5563;
+  --accent-ink: #ffffff;
+}
+
+html[data-palette="red"] {
+  --accent: #e4635a;
+  --accent-ink: #1a0705;
+}
+html[data-theme="light"][data-palette="red"] {
+  --accent: #b3261e;
+  --accent-ink: #ffffff;
+}
+
 /* Header */
 
 .site-header {
@@ -616,6 +655,58 @@ h2 {
   flex-wrap: wrap;
 }
 
+
+/* Selector de paleta (vista previa) */
+
+.palette-picker {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--header-bg);
+  backdrop-filter: blur(10px);
+}
+
+.palette-title {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  margin-right: 2px;
+}
+
+.swatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  padding: 0;
+}
+.swatch[data-swatch="amber"] { background: #e2ae57; }
+.swatch[data-swatch="blue"] { background: #4d7fe8; }
+.swatch[data-swatch="slate"] { background: #7f8a96; }
+.swatch[data-swatch="red"] { background: #cf4b42; }
+
+html[data-palette="amber"] .swatch[data-swatch="amber"],
+html[data-palette="blue"] .swatch[data-swatch="blue"],
+html[data-palette="slate"] .swatch[data-swatch="slate"],
+html[data-palette="red"] .swatch[data-swatch="red"] {
+  outline: 2px solid var(--fg);
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  .palette-title { display: none; }
+}
+
 /* Footer */
 
 .site-footer {
@@ -635,6 +726,16 @@ h2 {
 
 .mono {
   font-family: var(--font-mono);
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.footer-links a:hover {
+  color: var(--accent);
 }
 
 /* Buttons */

@@ -44,7 +44,11 @@ export function Footer({ t }: { t: Dict }) {
     <footer className="site-footer">
       <div className="wrap footer-inner">
         <span>© 2026 {t.footer}</span>
-        <span className="mono">{t.contact.location}</span>
+        <span className="footer-links">
+          {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+          <a href="/marca/index.html">{t.nav.brand}</a>
+          <span className="mono">{t.contact.location}</span>
+        </span>
       </div>
     </footer>
   );

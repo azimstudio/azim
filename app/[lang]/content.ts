@@ -12,7 +12,7 @@ const es = {
   meta: {
     title: "Admin Zaid Ibáñez Martínez · Ciencia de datos y software científico",
     description:
-      "Físico en formación por la UNAM. Ciencia de datos, desarrollo de software y visualización 3D para paleontología.",
+      "Estudiante de Física en la UNAM. Desarrollo software científico y ciencia de datos: del modelo de machine learning al visor de fósiles en 3D.",
   },
   nav: {
     about: "Sobre mí",
@@ -21,15 +21,17 @@ const es = {
     skills: "Herramientas",
     contact: "Contacto",
     theme: "Cambiar tema claro/oscuro",
+    palette: "Color",
+    brand: "Marca",
     home: "Admin Zaid, inicio",
     lang: "Ver en inglés",
   },
   hero: {
-    eyebrow: "Ciencia de datos · Paleontología computacional",
+    eyebrow: "Ciencia de datos · Desarrollo de software",
     name: "Admin Zaid Ibáñez Martínez",
     role: "Científico de datos · Desarrollador de software",
     tagline: "Del fósil al píxel.",
-    lead: "Estudiante de Física en la UNAM. Trabajo en la intersección de datos, software y paleontología: desde modelos de machine learning hasta visores de fósiles en 3D.",
+    lead: "Estudiante de Física en la UNAM. Realizo mi servicio social como desarrollador en el laboratorio de inteligencia artificial en paleontología del Instituto de Geología. Me interesan los datos, el software y la visualización 3D.",
     ctaProjects: "Ver proyectos",
     ctaContact: "Contacto",
     location: "Ciudad de México",
@@ -39,7 +41,7 @@ const es = {
     title: "Sobre mí",
     lead: "Datos, software y registro fósil.",
     paragraphs: [
-      "Estudio la Licenciatura en Física en la Facultad de Ciencias de la UNAM y colaboro en el laboratorio de inteligencia artificial en paleontología del Instituto de Geología, donde desarrollo software científico para el estudio de fósiles en tres dimensiones.",
+      "Estudio la Licenciatura en Física en la Facultad de Ciencias de la UNAM. Actualmente realizo mi servicio social como desarrollador en el laboratorio de inteligencia artificial en paleontología del Instituto de Geología, donde construyo software científico para el estudio de fósiles en tres dimensiones.",
       "Antes trabajé como desarrollador de software en el Sistema de Transporte Colectivo Metro de la Ciudad de México, donde construí una aplicación web de facturación integrada al sistema operativo del metro. Me interesa aplicar ciencia de datos y aprendizaje automático a problemas científicos concretos, y que las herramientas sean accesibles para cualquier investigador.",
     ],
     facts: [
@@ -56,7 +58,7 @@ const es = {
     items: [
       {
         period: "2026 — presente",
-        role: "Desarrollador",
+        role: "Desarrollador · servicio social",
         org: "Laboratorio de Inteligencia Artificial en Paleontología",
         place: "Instituto de Geología, UNAM",
         bullets: [
@@ -185,7 +187,7 @@ const en: typeof es = {
   meta: {
     title: "Admin Zaid Ibáñez Martínez · Data science & scientific software",
     description:
-      "Physics student at UNAM. Data science, software development and 3D visualization for paleontology.",
+      "Physics student at UNAM. I build scientific software and data science: from machine learning models to 3D fossil viewers.",
   },
   nav: {
     about: "About",
@@ -194,15 +196,17 @@ const en: typeof es = {
     skills: "Tools",
     contact: "Contact",
     theme: "Toggle light/dark theme",
+    palette: "Color",
+    brand: "Brand",
     home: "Admin Zaid, home",
     lang: "View in Spanish",
   },
   hero: {
-    eyebrow: "Data science · Computational paleontology",
+    eyebrow: "Data science · Software development",
     name: "Admin Zaid Ibáñez Martínez",
     role: "Data scientist · Software developer",
     tagline: "From fossil to pixel.",
-    lead: "Physics student at UNAM. I work where data, software and paleontology meet: from machine learning models to 3D fossil viewers.",
+    lead: "Physics student at UNAM. I am completing my social service as a developer at the artificial intelligence in paleontology laboratory of the Institute of Geology. I am interested in data, software and 3D visualization.",
     ctaProjects: "View projects",
     ctaContact: "Contact",
     location: "Mexico City",
@@ -212,7 +216,7 @@ const en: typeof es = {
     title: "About",
     lead: "Data, software and the fossil record.",
     paragraphs: [
-      "I am studying Physics at the School of Sciences of UNAM and collaborate at the artificial intelligence in paleontology laboratory of the Institute of Geology, where I build scientific software for the study of fossils in three dimensions.",
+      "I am studying Physics at the School of Sciences of UNAM. I am currently completing my social service as a developer at the artificial intelligence in paleontology laboratory of the Institute of Geology, where I build scientific software for the study of fossils in three dimensions.",
       "Previously I worked as a software developer at the Mexico City Metro (Sistema de Transporte Colectivo), where I built a high-traffic billing web application integrated with the metro's operating system. I am interested in applying data science and machine learning to concrete scientific problems, and in making tools accessible to any researcher.",
     ],
     facts: [
@@ -229,7 +233,7 @@ const en: typeof es = {
     items: [
       {
         period: "2026 — present",
-        role: "Developer",
+        role: "Developer · social service",
         org: "Artificial Intelligence in Paleontology Laboratory",
         place: "Institute of Geology, UNAM",
         bullets: [

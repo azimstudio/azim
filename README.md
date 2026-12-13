@@ -29,6 +29,23 @@ app/
 proxy.ts                  Redirige "/" al idioma del navegador
 ```
 
+## Paletas (vista previa)
+
+El sitio trae cuatro paletas conmutables desde el selector flotante de la esquina inferior derecha. También se pueden abrir por URL:
+
+- `/es?palette=amber`
+- `/es?palette=blue`
+- `/es?palette=slate`
+- `/es?palette=red`
+
+La elección se guarda en `localStorage.palette`. Cuando se defina la paleta final, se elimina el selector y se deja solo el acento elegido.
+
+## Manual de marca
+
+- `/marca/index.html` — manual navegable (identidad, símbolo, color, tipografía, aplicaciones).
+- `/marca/brandbook.pdf` — misma versión en PDF.
+- `/marca/assets/` — símbolo en SVG (color y monocromo).
+
 ## Dónde editar
 
 - Textos, proyectos, trayectoria y contacto: `app/[lang]/content.ts`.

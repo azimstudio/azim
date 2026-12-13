@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
 import { content, hasLocale, locales } from "./content";
 import { Header, Footer } from "./site-chrome";
+import PalettePicker from "./palette-picker";
 import "../globals.css";
 
 const display = Space_Grotesk({
@@ -18,7 +19,7 @@ const mono = JetBrains_Mono({
 });
 
 // Aplica el tema guardado (o el del sistema) antes de pintar, para evitar el destello.
-const themeScript = `try{document.documentElement.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark")}catch(e){}`;
+const themeScript = `try{var d=document.documentElement;var q=new URLSearchParams(location.search).get("palette");if(q&&["amber","blue","slate","red"].indexOf(q)>=0)localStorage.setItem("palette",q);d.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");d.dataset.palette=localStorage.getItem("palette")||"amber"}catch(e){}`;
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -84,6 +85,7 @@ export default async function RootLayout({
         <Header lang={lang} t={t} />
         <main id="main">{children}</main>
         <Footer t={t} />
+        <PalettePicker label={t.nav.palette} />
       </body>
     </html>
   );
