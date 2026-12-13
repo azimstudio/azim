@@ -19,6 +19,10 @@ const palettes = [
   { id: "blue", label: "Azul" },
   { id: "slate", label: "Grafito" },
   { id: "red", label: "Rojo" },
+  { id: "green", label: "Verde" },
+  { id: "violet", label: "Violeta" },
+  { id: "cyan", label: "Cian" },
+  { id: "terracotta", label: "Terracota" },
 ];
 
 function applySkin(skin: Skin) {
