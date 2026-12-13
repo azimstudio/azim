@@ -11,5 +11,5 @@ export function proxy(request: NextRequest) {
 
 export const config = {
   // Omite _next y cualquier archivo con extensión.
-  matcher: ["/((?!_next|.*\\..*).*)"],
+  matcher: ["/((?!_next|opengraph-image|twitter-image|.*\\..*).*)"],
 };

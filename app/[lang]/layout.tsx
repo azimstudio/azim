@@ -55,6 +55,21 @@ export async function generateMetadata({
       description: t.meta.description,
       type: "website",
       locale: lang === "es" ? "es_MX" : "en_US",
+      siteName: "AZIM",
+      images: [
+        {
+          url: "/opengraph-image",
+          width: 1200,
+          height: 630,
+          alt: "AZIM · Admin Zaid Ibáñez Martínez",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: t.meta.title,
+      description: t.meta.description,
+      images: ["/opengraph-image"],
     },
   };
 }
