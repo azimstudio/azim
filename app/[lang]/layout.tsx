@@ -76,7 +76,7 @@ export default async function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <noscript>
-          <style>{`.type-live{visibility:visible!important}.type-ghost{visibility:hidden!important}section:not(.hero){opacity:1!important;transform:none!important}`}</style>
+          <style>{`.type-live{visibility:visible!important}.type-ghost{visibility:hidden!important}section:not(.hero){opacity:1!important;transform:none!important}.card,.tl>li,.skill-group{opacity:1!important}`}</style>
         </noscript>
       </head>
       <body>
