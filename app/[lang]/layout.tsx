@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Space_Grotesk, Share_Tech_Mono } from "next/font/google";
 import { content, hasLocale, locales } from "./content";
 import { Header, Footer } from "./site-chrome";
+import ScrollReveal from "./scroll-reveal";
 import "../globals.css";
 
 const display = Space_Grotesk({
@@ -75,7 +76,7 @@ export default async function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <noscript>
-          <style>{`.type-live{visibility:visible!important}.type-ghost{visibility:hidden!important}`}</style>
+          <style>{`.type-live{visibility:visible!important}.type-ghost{visibility:hidden!important}section:not(.hero){opacity:1!important;transform:none!important}`}</style>
         </noscript>
       </head>
       <body>
@@ -84,6 +85,7 @@ export default async function RootLayout({
         </a>
         <Header lang={lang} t={t} />
         <main id="main">{children}</main>
+        <ScrollReveal />
         <Footer t={t} />
       </body>
     </html>

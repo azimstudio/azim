@@ -25,6 +25,7 @@ export function Header({ lang, t }: { lang: Locale; t: Dict }) {
             priority
           />
           <span className="brand-name">AZIM</span>
+          <span className="status-dot" aria-hidden="true" />
         </a>
 
         <nav className="links" aria-label="Secciones">
