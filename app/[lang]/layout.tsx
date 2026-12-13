@@ -17,7 +17,7 @@ const mono = Share_Tech_Mono({
   weight: "400",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://azimstudio.dev";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://azimstudio.vercel.app";
 
 const themeScript = `try{var t=new URLSearchParams(location.search).get("theme");if(t==="light"||t==="dark")localStorage.setItem("theme",t);document.documentElement.dataset.theme=localStorage.getItem("theme")||"dark"}catch(e){}`;
 

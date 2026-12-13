@@ -7,7 +7,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   const t = content[lang];
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://azimstudio.dev";
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://azimstudio.vercel.app";
 
   const personSchema = {
     "@context": "https://schema.org",
