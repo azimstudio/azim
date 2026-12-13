@@ -9,7 +9,7 @@ export default function ThemeToggle({ label }: { label: string }) {
   }
 
   return (
-    <button className="icon-btn" type="button" onClick={toggle} aria-label={label} title={label}>
+    <button className="icon-btn theme-btn" type="button" onClick={toggle} aria-label={label} title={label}>
       <svg className="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
         <circle cx="12" cy="12" r="4.2" fill="currentColor" />
         <g stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">

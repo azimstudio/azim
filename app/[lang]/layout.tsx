@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
-import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
+import { Space_Grotesk, Inter, JetBrains_Mono, Fraunces } from "next/font/google";
 import { content, hasLocale, locales } from "./content";
 import { Header, Footer } from "./site-chrome";
-import PalettePicker from "./palette-picker";
+import PreviewControls from "./preview-controls";
 import "../globals.css";
 
 const display = Space_Grotesk({
@@ -17,9 +17,15 @@ const mono = JetBrains_Mono({
   subsets: ["latin"],
   weight: ["400", "500"],
 });
+const serif = Fraunces({
+  variable: "--font-serif",
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  style: ["normal", "italic"],
+});
 
 // Aplica el tema guardado (o el del sistema) antes de pintar, para evitar el destello.
-const themeScript = `try{var d=document.documentElement;var q=new URLSearchParams(location.search).get("palette");if(q&&["amber","blue","slate","red"].indexOf(q)>=0)localStorage.setItem("palette",q);d.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");d.dataset.palette=localStorage.getItem("palette")||"amber"}catch(e){}`;
+const themeScript = `try{var d=document.documentElement;var u=new URLSearchParams(location.search);var q=u.get("palette");if(q&&["amber","blue","slate","red"].indexOf(q)>=0)localStorage.setItem("palette",q);var k=u.get("skin");if(k&&["editorial","console","specimen","swiss"].indexOf(k)>=0){localStorage.setItem("skin",k);if(!q){var r={console:"blue",specimen:"red",swiss:"red"}[k];if(r)localStorage.setItem("palette",r)}}var s=localStorage.getItem("skin")||"editorial";var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");if(s==="console")t="dark";if(s==="specimen"||s==="swiss")t="light";d.dataset.theme=t;d.dataset.skin=s;d.dataset.palette=localStorage.getItem("palette")||"amber"}catch(e){}`;
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -73,7 +79,7 @@ export default async function RootLayout({
     <html
       lang={lang}
       suppressHydrationWarning
-      className={`${display.variable} ${body.variable} ${mono.variable}`}
+      className={`${display.variable} ${body.variable} ${mono.variable} ${serif.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
@@ -85,7 +91,7 @@ export default async function RootLayout({
         <Header lang={lang} t={t} />
         <main id="main">{children}</main>
         <Footer t={t} />
-        <PalettePicker label={t.nav.palette} />
+        <PreviewControls styleLabel={t.nav.style} colorLabel={t.nav.palette} />
       </body>
     </html>
   );

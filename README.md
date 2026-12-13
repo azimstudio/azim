@@ -29,6 +29,17 @@ app/
 proxy.ts                  Redirige "/" al idioma del navegador
 ```
 
+## Estilos (vista previa)
+
+Cuatro sistemas visuales completos, conmutables desde el panel flotante o por URL:
+
+- `/es?skin=editorial` — grotesca, tarjetas suaves (actual)
+- `/es?skin=console` — monoespaciada, terminal, acento azul
+- `/es?skin=specimen` — serif, papel, ficha de colección
+- `/es?skin=swiss` — blanco y negro, mayúsculas, rojo señal
+
+Cada estilo fija su tema y propone una paleta; el color se puede cambiar aparte.
+
 ## Paletas (vista previa)
 
 El sitio trae cuatro paletas conmutables desde el selector flotante de la esquina inferior derecha. También se pueden abrir por URL:
@@ -40,10 +51,11 @@ El sitio trae cuatro paletas conmutables desde el selector flotante de la esquin
 
 La elección se guarda en `localStorage.palette`. Cuando se defina la paleta final, se elimina el selector y se deja solo el acento elegido.
 
-## Manual de marca
+## Manuales de marca
 
-- `/marca/index.html` — manual navegable (identidad, símbolo, color, tipografía, aplicaciones).
-- `/marca/brandbook.pdf` — misma versión en PDF.
+- `/marca/index.html` — índice de los cuatro sistemas visuales.
+- `/marca/brandbook.html?skin=editorial|console|specimen|swiss` — manual navegable por estilo.
+- `/marca/brandbook-<estilo>.pdf` — un PDF por estilo.
 - `/marca/assets/` — símbolo en SVG (color y monocromo).
 
 ## Dónde editar

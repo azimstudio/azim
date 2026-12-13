@@ -3,489 +3,184 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Admin Zaid · Manual de marca v0.1</title>
+<title>Admin Zaid · Manuales de marca</title>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap');
 
   :root {
-    --carbon: #0b0c0d;
+    --bg: #0b0c0d;
     --surface: #121417;
-    --bone: #f7f4ec;
-    --paper: #fffdf8;
-    --ink: #16181a;
-    --muted: #5d636b;
-    --line: rgba(20, 22, 24, 0.14);
-    --amber: #e2ae57;
-    --amber-deep: #a8731a;
+    --fg: #ecebe6;
+    --muted: #9aa1a9;
+    --line: rgba(255, 255, 255, 0.12);
   }
 
   * { box-sizing: border-box; }
 
   body {
     margin: 0;
-    background: var(--bone);
-    color: var(--ink);
+    background: var(--bg);
+    color: var(--fg);
     font-family: 'Inter', system-ui, sans-serif;
-    font-size: 10.5pt;
-    line-height: 1.6;
+    line-height: 1.55;
     -webkit-font-smoothing: antialiased;
   }
 
-  h1, h2, h3, h4 { font-family: 'Space Grotesk', sans-serif; margin: 0; letter-spacing: -0.02em; }
-  p { margin: 0 0 10px; }
-  a { color: inherit; }
-  code, .mono { font-family: 'JetBrains Mono', monospace; }
+  h1, h2 { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.03em; margin: 0; }
+  a { color: inherit; text-decoration: none; }
 
-  .page {
-    max-width: 900px;
-    margin: 0 auto;
-    background: var(--paper);
-    padding: 56px 64px;
-  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 64px 24px 72px; }
 
-  /* Cover */
-  .cover {
-    background: var(--carbon);
-    color: var(--bone);
-    padding: 72px 64px 56px;
-    position: relative;
-    overflow: hidden;
-  }
-  .cover .bars { display: flex; gap: 6px; margin-bottom: 56px; }
-  .cover .bars span { height: 4px; border-radius: 2px; background: var(--amber); }
-  .cover .bars span:nth-child(1) { width: 36px; opacity: .35; }
-  .cover .bars span:nth-child(2) { width: 52px; opacity: .5; }
-  .cover .bars span:nth-child(3) { width: 68px; opacity: .68; }
-  .cover .bars span:nth-child(4) { width: 84px; opacity: .85; }
-  .cover .bars span:nth-child(5) { width: 100px; }
+  .bars { display: flex; gap: 5px; margin-bottom: 34px; }
+  .bars span { height: 3px; border-radius: 2px; background: #e2ae57; }
+  .bars span:nth-child(1) { width: 22px; opacity: .35; }
+  .bars span:nth-child(2) { width: 30px; opacity: .5; }
+  .bars span:nth-child(3) { width: 40px; opacity: .68; }
+  .bars span:nth-child(4) { width: 52px; opacity: .85; }
+  .bars span:nth-child(5) { width: 64px; }
 
-  .cover .eyebrow {
+  .eyebrow {
     font-family: 'JetBrains Mono', monospace;
-    font-size: 9pt;
+    font-size: 10px;
     letter-spacing: .16em;
     text-transform: uppercase;
-    color: var(--amber);
-    margin-bottom: 18px;
-  }
-  .cover h1 { font-size: 46pt; line-height: 1; letter-spacing: -.04em; }
-  .cover .claim {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 19pt;
-    color: var(--amber);
-    margin-top: 14px;
-  }
-  .cover .sub {
-    max-width: 480px;
-    color: #b9bdc4;
-    margin-top: 26px;
-    font-size: 10.5pt;
-  }
-  .cover .meta {
-    display: flex;
-    gap: 32px;
-    margin-top: 56px;
-    padding-top: 18px;
-    border-top: 1px solid rgba(255,255,255,.14);
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 8.5pt;
-    color: #8f959d;
-    letter-spacing: .06em;
-    text-transform: uppercase;
+    color: #e2ae57;
+    margin-bottom: 12px;
   }
 
-  /* Sections */
-  section { padding: 44px 0 8px; border-top: 1px solid var(--line); margin-top: 36px; }
-  section:first-of-type { border-top: none; margin-top: 0; padding-top: 0; }
+  h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.02; }
+  .sub { color: var(--muted); max-width: 620px; margin: 14px 0 0; }
 
-  .sec-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 6px; }
-  .sec-num { font-family: 'JetBrains Mono', monospace; font-size: 8.5pt; color: var(--amber-deep); }
-  h2 { font-size: 20pt; }
-  .lead { color: var(--muted); max-width: 620px; margin-bottom: 22px; }
-
-  h3 { font-size: 11.5pt; margin: 22px 0 8px; }
-  h4 { font-size: 10pt; margin: 0 0 4px; }
-
-  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
-  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 38px;
+  }
 
   .card {
     border: 1px solid var(--line);
-    border-radius: 10px;
-    padding: 16px 18px;
-    background: #fff;
-  }
-  .card p { color: var(--muted); font-size: 9.4pt; margin: 0; }
-
-  /* Symbol */
-  .symbol-stage {
-    background: var(--carbon);
     border-radius: 12px;
-    padding: 34px;
-    display: grid;
-    place-items: center;
-    margin: 8px 0 14px;
-  }
-  .symbol-stage.light { background: var(--bone); border: 1px solid var(--line); }
-  .mark { display: flex; flex-direction: column; gap: 5px; width: 120px; }
-  .mark span { height: 7px; border-radius: 3px; background: var(--amber); }
-  .mark span:nth-child(1) { width: 70%; opacity: .35; }
-  .mark span:nth-child(2) { width: 80%; opacity: .5; }
-  .mark span:nth-child(3) { width: 90%; opacity: .68; }
-  .mark span:nth-child(4) { width: 100%; opacity: .85; }
-  .mark span:nth-child(5) { width: 110%; }
-
-  .rules { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-  .rule { border-left: 2px solid var(--amber-deep); padding: 2px 0 2px 12px; }
-  .rule .k { font-family: 'JetBrains Mono', monospace; font-size: 8pt; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
-  .rule p { margin: 2px 0 0; font-size: 9.4pt; }
-
-  /* Lockup */
-  .lockup {
+    background: var(--surface);
+    padding: 20px;
     display: flex;
-    align-items: center;
-    gap: 14px;
-    padding: 26px;
-    border-radius: 12px;
-    background: var(--carbon);
-    color: var(--bone);
+    flex-direction: column;
+    gap: 10px;
   }
-  .lockup .mark { width: 54px; gap: 3px; }
-  .lockup .mark span { height: 4px; border-radius: 2px; }
-  .lockup .wordmark { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 20pt; letter-spacing: -.02em; }
 
-  /* Color */
-  .palettes { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  .palette { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; }
-  .palette .preview { padding: 18px; color: #fff; }
-  .palette .preview .mini-mark { display: flex; gap: 3px; margin-bottom: 14px; }
-  .palette .preview .mini-mark span { height: 3px; border-radius: 2px; }
-  .palette .preview .mini-mark span:nth-child(1) { width: 16px; }
-  .palette .preview .mini-mark span:nth-child(2) { width: 22px; }
-  .palette .preview .mini-mark span:nth-child(3) { width: 30px; }
-  .palette .preview .mini-title { font-family: 'Space Grotesk', sans-serif; font-size: 14pt; margin-bottom: 2px; }
-  .palette .preview .mini-sub { font-size: 8.6pt; opacity: .75; }
-  .palette .preview .mini-btn {
-    display: inline-block;
-    margin-top: 12px;
-    padding: 5px 10px;
-    border-radius: 5px;
-    font-size: 8pt;
-    font-weight: 600;
+  .card-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .card h2 { font-size: 1.15rem; }
+  .skin-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    color: var(--muted);
   }
-  .palette .info { padding: 12px 14px; }
-  .palette .name { font-weight: 600; font-size: 9.6pt; }
-  .palette .hex { font-family: 'JetBrains Mono', monospace; font-size: 8.2pt; color: var(--muted); margin-top: 2px; }
-  .palette .note { font-size: 8.6pt; color: var(--muted); margin-top: 6px; }
 
-  .neutral-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 8px; }
-  .neutral { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
-  .neutral .chip { height: 52px; }
-  .neutral .label { padding: 7px 9px; font-family: 'JetBrains Mono', monospace; font-size: 7.6pt; color: var(--muted); }
+  .swatches { display: flex; gap: 6px; }
+  .swatches i { width: 14px; height: 14px; border-radius: 50%; display: block; border: 1px solid rgba(255,255,255,.22); }
 
-  /* Type */
-  .type-row { display: grid; grid-template-columns: 150px 1fr; gap: 20px; padding: 14px 0; border-bottom: 1px solid var(--line); }
-  .type-row .label { font-family: 'JetBrains Mono', monospace; font-size: 8pt; color: var(--muted); text-transform: uppercase; letter-spacing: .1em; }
-  .type-sample-display { font-family: 'Space Grotesk', sans-serif; font-size: 26pt; line-height: 1.1; letter-spacing: -.03em; }
-  .type-sample-body { font-size: 10.5pt; }
-  .type-sample-mono { font-family: 'JetBrains Mono', monospace; font-size: 10pt; }
+  .card p { margin: 0; color: var(--muted); font-size: 13px; }
 
-  /* Applications */
-  .apps { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  .app { border: 1px solid var(--line); border-radius: 10px; padding: 18px; background: #fff; }
-  .app .k { font-family: 'JetBrains Mono', monospace; font-size: 7.8pt; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin-bottom: 10px; }
-
-  .favicon-demo { display: flex; align-items: center; gap: 12px; }
-  .favicon { width: 40px; height: 40px; border-radius: 10px; background: var(--carbon); display: flex; flex-direction: column; justify-content: center; gap: 2.5px; padding: 9px; }
-  .favicon span { height: 3px; border-radius: 1.5px; background: var(--amber); }
-  .favicon span:nth-child(1) { width: 60%; opacity: .35; }
-  .favicon span:nth-child(2) { width: 75%; opacity: .6; }
-  .favicon span:nth-child(3) { width: 90%; opacity: .8; }
-  .favicon span:nth-child(4) { width: 100%; }
-
-  .bizcard { background: var(--carbon); color: var(--bone); border-radius: 8px; padding: 16px; }
-  .bizcard .nm { font-family: 'Space Grotesk', sans-serif; font-size: 12pt; }
-  .bizcard .rl { font-size: 8pt; color: var(--amber); margin-top: 2px; }
-  .bizcard .ct { font-family: 'JetBrains Mono', monospace; font-size: 7.4pt; color: #8f959d; margin-top: 14px; line-height: 1.8; }
-
-  .signature { font-size: 9pt; }
-  .signature .nm { font-weight: 600; }
-  .signature .rl { color: var(--muted); font-size: 8.4pt; }
-
-  .banner-demo {
-    background: var(--carbon);
-    color: var(--bone);
-    border-radius: 8px;
-    padding: 18px;
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 13pt;
+  .links { display: flex; gap: 8px; margin-top: auto; padding-top: 6px; flex-wrap: wrap; }
+  .links a {
+    font-size: 12px;
+    padding: 6px 10px;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    color: var(--fg);
   }
-  .banner-demo small { display: block; font-family: 'JetBrains Mono', monospace; font-size: 7.4pt; color: var(--amber); letter-spacing: .1em; text-transform: uppercase; margin-top: 6px; }
+  .links a:hover { border-color: #e2ae57; color: #e2ae57; }
+  .links a.primary { background: #e2ae57; border-color: #e2ae57; color: #171204; font-weight: 600; }
 
-  /* Do / don't */
-  .donts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
-  .dont { border: 1px dashed var(--line); border-radius: 8px; padding: 12px; text-align: center; font-size: 8.4pt; color: var(--muted); }
-  .dont .x { display: block; font-size: 16pt; color: #b3261e; margin-bottom: 4px; }
-
-  /* Footer */
-  .doc-footer {
-    margin-top: 44px;
+  footer {
+    margin-top: 40px;
     padding-top: 16px;
     border-top: 1px solid var(--line);
     display: flex;
     justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 8pt;
+    font-size: 10px;
     color: var(--muted);
     text-transform: uppercase;
     letter-spacing: .08em;
   }
-
-  @media print {
-    @page { size: A4; margin: 14mm 16mm; }
-    body { background: #fff; }
-    .page { max-width: none; padding: 0; box-shadow: none; }
-    .cover { margin: -14mm -16mm 0; padding: 18mm 16mm 14mm; break-after: page; }
-    section { break-inside: avoid; }
-    .palettes, .apps, .grid2, .grid3 { break-inside: avoid; }
-    a { text-decoration: none; }
-  }
+  footer a:hover { color: #e2ae57; }
 
   @media (max-width: 720px) {
-    .page { padding: 28px 22px; }
-    .cover { padding: 44px 22px 36px; }
-    .cover h1 { font-size: 32pt; }
-    .grid2, .grid3, .palettes, .apps, .neutral-row, .donts { grid-template-columns: 1fr; }
-    .type-row { grid-template-columns: 1fr; gap: 4px; }
+    .grid { grid-template-columns: 1fr; }
+    .wrap { padding: 44px 20px 56px; }
   }
 </style>
 </head>
 <body>
+<div class="wrap">
 
-<div class="cover">
   <div class="bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-  <div class="eyebrow">Manual de marca · v0.1</div>
-  <h1>Admin Zaid</h1>
-  <div class="claim">Del fósil al píxel.</div>
-  <p class="sub">Identidad personal de Admin Zaid Ibáñez Martínez: estudiante de Física, desarrollador y científico de datos. Un sistema sobrio, técnico y legible, pensado para un portafolio que también funciona como CV.</p>
-  <div class="meta">
-    <span>Diciembre 2026</span>
-    <span>Versión 0.1</span>
-    <span>Documento de trabajo</span>
-  </div>
-</div>
+  <div class="eyebrow">Manuales de marca · v0.1</div>
+  <h1>Cuatro sistemas visuales</h1>
+  <p class="sub">El mismo contenido, cuatro direcciones de diseño. Cada manual existe en HTML y PDF; el sitio permite alternarlos en vivo desde el selector de la esquina inferior derecha.</p>
 
-<div class="page">
+  <div class="grid">
 
-  <section>
-    <div class="sec-head"><span class="sec-num">01</span><h2>Identidad</h2></div>
-    <p class="lead">La marca no describe un laboratorio ni una disciplina: describe a una persona que construye software para resolver problemas científicos.</p>
-
-    <div class="grid2">
-      <div>
-        <h3>Quién</h3>
-        <p>Estudiante de la Licenciatura en Física en la Facultad de Ciencias de la UNAM. Desarrollador en el laboratorio de inteligencia artificial en paleontología del Instituto de Geología. Antes, desarrollador de software en el STC Metro.</p>
-        <h3>Claim</h3>
-        <p class="mono" style="font-size:12pt">Del fósil al píxel.</p>
-        <p>Resume el trayecto de su trabajo: convertir materia del pasado en datos que se pueden analizar, visualizar y compartir.</p>
+    <article class="card">
+      <div class="card-top"><h2>Editorial</h2><span class="skin-tag">Ámbar</span></div>
+      <div class="swatches">
+        <i style="background:#e2ae57"></i><i style="background:#0b0c0d"></i><i style="background:#f7f4ec"></i>
       </div>
-      <div>
-        <h3>Personalidad</h3>
-        <div class="card" style="margin-bottom:10px">
-          <h4>Preciso</h4>
-          <p>Prefiere el dato exacto a la frase bonita. Cifras, fuentes y versiones.</p>
-        </div>
-        <div class="card" style="margin-bottom:10px">
-          <h4>Curioso</h4>
-          <p>Se mueve entre disciplinas: física, datos, 3D y paleontología.</p>
-        </div>
-        <div class="card">
-          <h4>Claro</h4>
-          <p>Explica antes de impresionar. La herramienta debe entenderla cualquiera.</p>
-        </div>
+      <p>Tipografía grotesca, tarjetas suaves y acento cálido. La versión actual del sitio.</p>
+      <div class="links">
+        <a class="primary" href="brandbook.html?skin=editorial">Ver manual</a>
+        <a href="brandbook-editorial.pdf">PDF</a>
       </div>
-    </div>
+    </article>
 
-    <h3>Tono de voz</h3>
-    <p>Primera persona, frases cortas, verbos concretos. Inglés y español con el mismo registro. Nunca “revolucionario”, “apasionado” ni “ninja”.</p>
-  </section>
-
-  <section>
-    <div class="sec-head"><span class="sec-num">02</span><h2>Símbolo</h2></div>
-    <p class="lead">Cinco estratos que se ensanchan: capas de sedimento, pero también capas de datos. Es el mismo gesto del favicon y del sitio.</p>
-
-    <div class="symbol-stage">
-      <div class="mark" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-    </div>
-
-    <div class="rules">
-      <div class="rule"><span class="k">Construcción</span><p>Cinco barras de 7&nbsp;px, separadas por 5&nbsp;px, alineadas a la izquierda y con anchos crecientes.</p></div>
-      <div class="rule"><span class="k">Área de respeto</span><p>El alto de una barra multiplicado por dos en cada lado.</p></div>
-      <div class="rule"><span class="k">Tamaño mínimo</span><p>16&nbsp;px de ancho en pantalla; 8&nbsp;mm en impresión.</p></div>
-      <div class="rule"><span class="k">Fondo</span><p>Carbón sobre fondos claros, hueso o ámbar sobre fondos oscuros.</p></div>
-    </div>
-
-    <h3>Usos incorrectos</h3>
-    <div class="donts">
-      <div class="dont"><span class="x">✕</span>Rotar o inclinar</div>
-      <div class="dont"><span class="x">✕</span>Aplicar degradados</div>
-      <div class="dont"><span class="x">✕</span>Cambiar el número de barras</div>
-      <div class="dont"><span class="x">✕</span>Usar colores fuera de la paleta</div>
-    </div>
-  </section>
-
-  <section>
-    <div class="sec-head"><span class="sec-num">03</span><h2>Logotipo</h2></div>
-    <p class="lead">El símbolo acompaña al nombre. La tipografía del logotipo es Space Grotesk 600; el nombre nunca se escribe en otro tipo ni se estira.</p>
-
-    <div class="lockup">
-      <div class="mark" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-      <span class="wordmark">Admin Zaid</span>
-    </div>
-    <p style="margin-top:12px;color:var(--muted);font-size:9.2pt">Versión principal: símbolo y nombre en horizontal. En espacios cuadrados se usa solo el símbolo.</p>
-  </section>
-
-  <section>
-    <div class="sec-head"><span class="sec-num">04</span><h2>Color</h2></div>
-    <p class="lead">Cuatro direcciones en evaluación. Todas parten de la misma base neutra y cambian únicamente el acento; la decisión está pendiente.</p>
-
-    <div class="palettes">
-      <div class="palette">
-        <div class="preview" style="background:#121417;border-bottom:4px solid #e2ae57">
-          <div class="mini-mark"><span style="background:#e2ae57;opacity:.35"></span><span style="background:#e2ae57;opacity:.6"></span><span style="background:#e2ae57"></span></div>
-          <div class="mini-title">Ámbar</div>
-          <div class="mini-sub">Actual · resina fósil</div>
-          <span class="mini-btn" style="background:#e2ae57;color:#171204">Ver proyectos</span>
-        </div>
-        <div class="info">
-          <div class="name">Ámbar</div>
-          <div class="hex">#E2AE57 · oscuro / #A8731A · claro</div>
-          <div class="note">Cálido y ligado a lo fósil. Riesgo: poco contraste con el carbón.</div>
-        </div>
+    <article class="card">
+      <div class="card-top"><h2>Consola</h2><span class="skin-tag">Azul</span></div>
+      <div class="swatches">
+        <i style="background:#6c9bff"></i><i style="background:#05070a"></i><i style="background:#d6e6f5"></i>
       </div>
-
-      <div class="palette">
-        <div class="preview" style="background:#0a1220;border-bottom:4px solid #6c9bff">
-          <div class="mini-mark"><span style="background:#6c9bff;opacity:.35"></span><span style="background:#6c9bff;opacity:.6"></span><span style="background:#6c9bff"></span></div>
-          <div class="mini-title">Azul</div>
-          <div class="mini-sub">Técnico · dato y confianza</div>
-          <span class="mini-btn" style="background:#6c9bff;color:#071120">Ver proyectos</span>
-        </div>
-        <div class="info">
-          <div class="name">Azul</div>
-          <div class="hex">#6C9BFF · oscuro / #2F5FD0 · claro</div>
-          <div class="note">El más legible y el más “software”. Menos distintivo frente a otros portafolios tech.</div>
-        </div>
+      <p>Todo en monoespaciada, bordes rectos y estética de terminal. La más técnica.</p>
+      <div class="links">
+        <a class="primary" href="brandbook.html?skin=console">Ver manual</a>
+        <a href="brandbook-console.pdf">PDF</a>
       </div>
+    </article>
 
-      <div class="palette">
-        <div class="preview" style="background:#101418;border-bottom:4px solid #a7b0ba">
-          <div class="mini-mark"><span style="background:#a7b0ba;opacity:.35"></span><span style="background:#a7b0ba;opacity:.6"></span><span style="background:#a7b0ba"></span></div>
-          <div class="mini-title">Grafito</div>
-          <div class="mini-sub">Sobrio · editorial</div>
-          <span class="mini-btn" style="background:#a7b0ba;color:#10141a">Ver proyectos</span>
-        </div>
-        <div class="info">
-          <div class="name">Grafito</div>
-          <div class="hex">#A7B0BA · oscuro / #4B5563 · claro</div>
-          <div class="note">Máxima sobriedad. El acento casi desaparece: depende de la tipografía.</div>
-        </div>
+    <article class="card">
+      <div class="card-top"><h2>Espécimen</h2><span class="skin-tag">Rojo óxido</span></div>
+      <div class="swatches">
+        <i style="background:#8c3b2e"></i><i style="background:#1d1a14"></i><i style="background:#f3eee2"></i>
       </div>
-
-      <div class="palette">
-        <div class="preview" style="background:#170807;border-bottom:4px solid #e4635a">
-          <div class="mini-mark"><span style="background:#e4635a;opacity:.35"></span><span style="background:#e4635a;opacity:.6"></span><span style="background:#e4635a"></span></div>
-          <div class="mini-title">Rojo</div>
-          <div class="mini-sub">Energía · alerta</div>
-          <span class="mini-btn" style="background:#e4635a;color:#1a0705">Ver proyectos</span>
-        </div>
-        <div class="info">
-          <div class="name">Rojo</div>
-          <div class="hex">#E4635A · oscuro / #B3261E · claro</div>
-          <div class="note">El más enérgico y memorable. Riesgo: se lee como error o alarma.</div>
-        </div>
+      <p>Serif de titular, papel cálido y reglas finas. Se lee como una ficha de colección.</p>
+      <div class="links">
+        <a class="primary" href="brandbook.html?skin=specimen">Ver manual</a>
+        <a href="brandbook-specimen.pdf">PDF</a>
       </div>
-    </div>
+    </article>
 
-    <h3>Base neutra (común a todas)</h3>
-    <div class="neutral-row">
-      <div class="neutral"><div class="chip" style="background:#0b0c0d"></div><div class="label">CARBÓN · #0B0C0D</div></div>
-      <div class="neutral"><div class="chip" style="background:#121417"></div><div class="label">SUPERFICIE · #121417</div></div>
-      <div class="neutral"><div class="chip" style="background:#f7f4ec"></div><div class="label">HUESO · #F7F4EC</div></div>
-      <div class="neutral"><div class="chip" style="background:#9aa1a9"></div><div class="label">GRIS · #9AA1A9</div></div>
-    </div>
-  </section>
-
-  <section>
-    <div class="sec-head"><span class="sec-num">05</span><h2>Tipografía</h2></div>
-    <p class="lead">Tres familias con funciones separadas. Ninguna se sustituye por otra.</p>
-
-    <div class="type-row">
-      <div class="label">Space Grotesk<br>600 · titulares</div>
-      <div class="type-sample-display">Del fósil al píxel</div>
-    </div>
-    <div class="type-row">
-      <div class="label">Inter<br>400–500 · texto</div>
-      <div class="type-sample-body">Estudiante de Física en la UNAM. Construyo software científico y herramientas de visualización 3D para el estudio de fósiles.</div>
-    </div>
-    <div class="type-row">
-      <div class="label">JetBrains Mono<br>400–500 · datos</div>
-      <div class="type-sample-mono">python train.py --epochs 40 · v0.1.0</div>
-    </div>
-  </section>
-
-  <section>
-    <div class="sec-head"><span class="sec-num">06</span><h2>Aplicaciones</h2></div>
-
-    <div class="apps">
-      <div class="app">
-        <div class="k">Favicon</div>
-        <div class="favicon-demo">
-          <div class="favicon"><span></span><span></span><span></span><span></span></div>
-          <div style="font-size:9pt;color:var(--muted)">Símbolo solo, sin texto.<br>Fondo carbón, barras en el acento.</div>
-        </div>
+    <article class="card">
+      <div class="card-top"><h2>Suizo</h2><span class="skin-tag">Rojo señal</span></div>
+      <div class="swatches">
+        <i style="background:#d7261e"></i><i style="background:#0d0d0d"></i><i style="background:#ffffff"></i>
       </div>
-
-      <div class="app">
-        <div class="k">Tarjeta de presentación</div>
-        <div class="bizcard">
-          <div class="nm">Admin Zaid Ibáñez Martínez</div>
-          <div class="rl">Desarrollador · Ciencia de datos</div>
-          <div class="ct">zaidibanez@gmail.com<br>adminzaid.dev</div>
-        </div>
+      <p>Blanco y negro, mayúsculas y reglas gruesas. Tipografía como única decoración.</p>
+      <div class="links">
+        <a class="primary" href="brandbook.html?skin=swiss">Ver manual</a>
+        <a href="brandbook-swiss.pdf">PDF</a>
       </div>
+    </article>
 
-      <div class="app">
-        <div class="k">Firma de correo</div>
-        <div class="signature">
-          <div class="nm">Admin Zaid Ibáñez Martínez</div>
-          <div class="rl">Desarrollador · Instituto de Geología, UNAM</div>
-          <div class="rl" style="margin-top:6px">zaidibanez@gmail.com · adminzaid.dev</div>
-        </div>
-      </div>
-
-      <div class="app">
-        <div class="k">Cabecera social</div>
-        <div class="banner-demo">Admin Zaid<small>Del fósil al píxel</small></div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="sec-head"><span class="sec-num">07</span><h2>Archivos</h2></div>
-    <p class="lead">Versión 0.1. Los archivos se actualizan cuando se elija la paleta definitiva.</p>
-    <div class="grid3">
-      <div class="card"><h4>Símbolo</h4><p><a href="assets/logo-mark.svg">logo-mark.svg</a></p></div>
-      <div class="card"><h4>Monocromo oscuro</h4><p><a href="assets/logo-mark-mono-carbon.svg">logo-mark-mono-carbon.svg</a></p></div>
-      <div class="card"><h4>Monocromo claro</h4><p><a href="assets/logo-mark-mono-white.svg">logo-mark-mono-white.svg</a></p></div>
-    </div>
-  </section>
-
-  <div class="doc-footer">
-    <span>Admin Zaid · Manual de marca v0.1</span>
-    <span>Diciembre 2026</span>
   </div>
 
-</div>
+  <footer>
+    <span>Admin Zaid · Manuales de marca v0.1</span>
+    <a href="/es">Volver al sitio →</a>
+  </footer>
 
+</div>
 </body>
 </html>
