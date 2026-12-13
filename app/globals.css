@@ -12,7 +12,7 @@
   --grid: transparent;
   --header-bg: rgba(19, 11, 13, 0.86);
   --stack-display: var(--font-display), sans-serif;
-  --stack-body: var(--font-body), system-ui, sans-serif;
+  --stack-body: var(--font-display), system-ui, sans-serif;
   --stack-mono: var(--font-mono), monospace;
   --radius-card: 14px;
   --radius-btn: 10px;
@@ -65,7 +65,7 @@ body {
   color: var(--fg);
   font-family: var(--stack-body);
   font-size: 16px;
-  line-height: 1.5;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -417,8 +417,8 @@ h2 {
 
 .about-text p {
   color: var(--muted);
-  font-size: 0.98rem;
-  line-height: 1.65;
+  font-size: 1rem;
+  line-height: 1.7;
   margin: 0 0 14px;
 }
 

@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
-import { Space_Grotesk, Inter, Share_Tech_Mono } from "next/font/google";
+import { Space_Grotesk, Share_Tech_Mono } from "next/font/google";
 import { content, hasLocale, locales } from "./content";
 import { Header, Footer } from "./site-chrome";
 import "../globals.css";
@@ -8,9 +8,8 @@ import "../globals.css";
 const display = Space_Grotesk({
   variable: "--font-display",
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: ["400", "500", "600", "700"],
 });
-const body = Inter({ variable: "--font-body", subsets: ["latin"] });
 const mono = Share_Tech_Mono({
   variable: "--font-mono",
   subsets: ["latin"],
@@ -71,7 +70,7 @@ export default async function RootLayout({
     <html
       lang={lang}
       suppressHydrationWarning
-      className={`${display.variable} ${body.variable} ${mono.variable}`}
+      className={`${display.variable} ${mono.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />

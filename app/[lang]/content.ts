@@ -12,7 +12,7 @@ const es = {
   meta: {
     title: "Admin Zaid Ibáñez Martínez · Ciencia de datos y software científico",
     description:
-      "Físico en formación por la UNAM. Desarrollo software científico y ciencia de datos: del modelo de machine learning al visor de fósiles en 3D.",
+      "Físico en formación por la UNAM. Desarrollo software, entreno modelos de aprendizaje profundo y aplico ciencia de datos a problemas científicos.",
   },
   nav: {
     about: "Sobre mí",
@@ -29,8 +29,8 @@ const es = {
     eyebrow: "Ciencia de datos · Desarrollo de software",
     name: "Admin Zaid Ibáñez Martínez",
     role: "Físico en formación · Desarrollador de software",
-    tagline: "Del fósil al píxel.",
-    lead: "Físico en formación por la UNAM. Realizo mi servicio social como desarrollador en el laboratorio de inteligencia artificial en paleontología del Instituto de Geología. Me interesan los datos, el software y la visualización 3D.",
+    tagline: "Entreno modelos. Construyo software.",
+    lead: "Físico en formación por la UNAM. Realizo mi servicio social como desarrollador en el laboratorio de inteligencia artificial en paleontología del Instituto de Geología. Me interesan el aprendizaje profundo, el software y la visualización 3D.",
     ctaProjects: "Ver proyectos",
     ctaContact: "Contacto",
     location: "Ciudad de México",
@@ -38,7 +38,7 @@ const es = {
   },
   about: {
     title: "Sobre mí",
-    lead: "Datos, software y registro fósil.",
+    lead: "Datos, modelos y software.",
     paragraphs: [
       "Estudio la Licenciatura en Física en la Facultad de Ciencias de la UNAM y estoy próximo a titularme. Actualmente realizo mi servicio social como desarrollador en el laboratorio de inteligencia artificial en paleontología del Instituto de Geología, donde construyo software científico para el estudio de fósiles en tres dimensiones.",
       "Antes trabajé como desarrollador de software en el Sistema de Transporte Colectivo Metro de la Ciudad de México, donde construí una aplicación web de facturación integrada al sistema operativo del metro. Me interesa aplicar ciencia de datos y aprendizaje automático a problemas científicos concretos, y que las herramientas sean accesibles para cualquier investigador.",
@@ -186,7 +186,7 @@ const en: typeof es = {
   meta: {
     title: "Admin Zaid Ibáñez Martínez · Data science & scientific software",
     description:
-      "Physics student at UNAM. I build scientific software and data science: from machine learning models to 3D fossil viewers.",
+      "Physics student at UNAM. I build software, train deep learning models and apply data science to scientific problems.",
   },
   nav: {
     about: "About",
@@ -203,8 +203,8 @@ const en: typeof es = {
     eyebrow: "Data science · Software development",
     name: "Admin Zaid Ibáñez Martínez",
     role: "Physics student · Software developer",
-    tagline: "From fossil to pixel.",
-    lead: "Physics student at UNAM. I am completing my social service as a developer at the artificial intelligence in paleontology laboratory of the Institute of Geology. I am interested in data, software and 3D visualization.",
+    tagline: "I train models. I build software.",
+    lead: "Physics student at UNAM. I am completing my social service as a developer at the artificial intelligence in paleontology laboratory of the Institute of Geology. I am interested in deep learning, software and 3D visualization.",
     ctaProjects: "View projects",
     ctaContact: "Contact",
     location: "Mexico City",
@@ -212,7 +212,7 @@ const en: typeof es = {
   },
   about: {
     title: "About",
-    lead: "Data, software and the fossil record.",
+    lead: "Data, models and software.",
     paragraphs: [
       "I am studying Physics at the School of Sciences of UNAM and I am close to graduating. I am currently completing my social service as a developer at the artificial intelligence in paleontology laboratory of the Institute of Geology, where I build scientific software for the study of fossils in three dimensions.",
       "Previously I worked as a software developer at the Mexico City Metro (Sistema de Transporte Colectivo), where I built a high-traffic billing web application integrated with the metro's operating system. I am interested in applying data science and machine learning to concrete scientific problems, and in making tools accessible to any researcher.",

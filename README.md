@@ -31,7 +31,7 @@ proxy.ts                  Redirige "/" al idioma del navegador
 
 ## Identidad
 
-Marca **AZIM** (Admin Zaid Ibáñez Martínez), dark-only, según el brandbook definitivo: Carbón `#130B0D`, Superficie `#1E1316`, Línea `#3A2429`, Carmesí `#E8455F`, Rosa pálido `#F4B6C2`, Marfil `#F3E9EA`. Space Grotesk 700 + Inter 400 + Share Tech Mono. Los vectores del logotipo viven en `public/marca/assets/`.
+Marca **AZIM** (Admin Zaid Ibáñez Martínez), dark-only, según el brandbook definitivo: Carbón `#130B0D`, Superficie `#1E1316`, Línea `#3A2429`, Carmesí `#E8455F`, Rosa pálido `#F4B6C2`, Marfil `#F3E9EA`. Space Grotesk 400–700 + Share Tech Mono (dos tipografías). Los vectores del logotipo viven en `public/marca/assets/`.
 
 ## Manuales de marca
 
