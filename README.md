@@ -1,8 +1,12 @@
 # azimstudio.dev
 
-Sitio personal de **Admin Zaid Ibañez Martínez** — desarrollo de software científico y paleontología computacional.
+Sitio personal de **Admin Zaid Ibáñez Martínez** — desarrollo de software, ciencia de datos y aprendizaje profundo.
 
 Next.js 16 (App Router) · React 19 · TypeScript · CSS propio. Bilingüe ES/EN.
+
+- Producción: <https://azimstudio.vercel.app/es>
+- Repositorio: <https://github.com/azimstudio/azim>
+- Dominio y correo (pendiente): [`docs/dominio-y-correo.md`](docs/dominio-y-correo.md)
 
 ## Desarrollo
 
@@ -52,10 +56,10 @@ Marca **AZIM** (Admin Zaid Ibáñez Martínez), dark-only, según el brandbook d
 - [x] Subir el CV a `public/cv/` y activar `contact.cv`.
 - [x] Confirmar fechas de la trayectoria con el CV.
 - [ ] Verificar el rol en cada proyecto (PaleoVox, Paleo-CNN, sitio del laboratorio).
-- [ ] Decidir si el CV publicado conserva el teléfono o se sube una versión sin datos de contacto.
+- [x] Publicar el CV sin teléfono.
 - [x] Renombrar GitHub `azim02cuco` → `azimstudio` y actualizar el enlace.
-- [ ] Comprar `azimstudio.dev` y confirmar `metadataBase`.
-- [ ] Desplegar en Vercel.
+- [ ] Dominio y correo: ver `docs/dominio-y-correo.md`.
+- [x] Desplegar en Vercel: <https://azimstudio.vercel.app/es>.
 
 ## Convenciones
 
