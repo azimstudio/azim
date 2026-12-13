@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { content, hasLocale } from "./content";
 import TypeLine from "./type-line";
+import DecodeText from "./decode-text";
 
 export default async function Page({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
@@ -67,7 +68,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       <section id="about" aria-labelledby="about-title">
         <div className="section-head">
           <span className="section-num">[01]</span>
-          <h2 id="about-title">{t.about.title}</h2>
+          <h2 id="about-title"><DecodeText text={t.about.title} /></h2>
         </div>
         <div className="about-grid">
           <div className="about-text">
@@ -91,7 +92,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       <section id="timeline" aria-labelledby="timeline-title">
         <div className="section-head">
           <span className="section-num">[02]</span>
-          <h2 id="timeline-title">{t.timeline.title}</h2>
+          <h2 id="timeline-title"><DecodeText text={t.timeline.title} /></h2>
         </div>
         <p className="section-lead">{t.timeline.lead}</p>
         <ol className="tl">
@@ -116,7 +117,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       <section id="projects" aria-labelledby="projects-title">
         <div className="section-head">
           <span className="section-num">[03]</span>
-          <h2 id="projects-title">{t.projects.title}</h2>
+          <h2 id="projects-title"><DecodeText text={t.projects.title} /></h2>
         </div>
         <p className="section-lead">{t.projects.lead}</p>
         <div className="grid">
@@ -150,7 +151,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       <section id="skills" aria-labelledby="skills-title">
         <div className="section-head">
           <span className="section-num">[04]</span>
-          <h2 id="skills-title">{t.skills.title}</h2>
+          <h2 id="skills-title"><DecodeText text={t.skills.title} /></h2>
         </div>
         <p className="section-lead">{t.skills.lead}</p>
         <div className="skills-grid">
@@ -171,7 +172,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       <section id="contact" aria-labelledby="contact-title">
         <div className="section-head">
           <span className="section-num">[05]</span>
-          <h2 id="contact-title">{t.contact.title}</h2>
+          <h2 id="contact-title"><DecodeText text={t.contact.title} /></h2>
         </div>
         <p className="section-lead">{t.contact.lead}</p>
 

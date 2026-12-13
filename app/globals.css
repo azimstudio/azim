@@ -809,6 +809,24 @@ h2 {
   50% { opacity: 0.2; }
 }
 
+
+/* Decode de titulares */
+
+.decode {
+  position: relative;
+  display: inline-block;
+}
+
+.decode-ghost {
+  visibility: hidden;
+}
+
+.decode-live {
+  position: absolute;
+  inset: 0;
+  white-space: nowrap;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
