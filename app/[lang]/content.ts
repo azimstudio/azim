@@ -62,7 +62,7 @@ const es = {
         place: "Instituto de Geología, UNAM",
         bullets: [
           "Desarrollo del sitio institucional bilingüe y de herramientas de software científico.",
-          "Colaboración en el ecosistema PaleoVox para el aumento de datos tafonómico.",
+          "Pruebas de QA del backend PaleoVox para el aumento de datos tafonómico.",
         ],
       },
       {
@@ -115,7 +115,7 @@ const es = {
       },
       {
         title: "Predicción de enfermedad cardíaca",
-        role: "Ciencia de datos · proyecto de curso",
+        role: "Ciencia de datos · proyecto de curso individual",
         period: "2025",
         description:
           "Clasificación para diagnóstico cardíaco con el dataset clínico de la UCI (303 pacientes, 13 variables). Comparación de regresión logística, árbol de decisión, random forest y XGBoost con GridSearchCV.",
@@ -132,19 +132,19 @@ const es = {
       },
       {
         title: "PaleoVox",
-        role: "Colaborador",
+        role: "Pruebas de QA",
         period: "2026",
         description:
-          "Backend de aumento de datos tafonómico: convierte mallas en vóxeles, aplica daño (compactación, erosión, rotación, fractura) y reconstruye la geometría.",
+          "Backend de aumento de datos tafonómico: convierte mallas en vóxeles, aplica daño (compactación, erosión, rotación, fractura) y reconstruye la geometría. Participé en las pruebas de calidad (QA) del proyecto.",
         stack: ["Python", "Open3D", "NumPy", "scikit-image"],
       },
       {
         title: "Paleo-CNN",
-        role: "Colaborador",
+        role: "Desarrollo principal",
         period: "2026 — presente",
         description:
-          "Clasificación de restos fósiles a partir de mallas 3D, con aumento de datos tafonómico para compensar la escasez de especímenes.",
-        stack: ["Python", "Aprendizaje profundo", "Ozboneviz"],
+          "Clasificación de restos fósiles a partir de mallas 3D, con aumento de datos tafonómico para compensar la escasez de especímenes. Incluye el catálogo web navegable del dataset y la propuesta técnica del proyecto; en desarrollo. Bajo la supervisión académica del Dr. Jesús Alberto Díaz Cruz.",
+        stack: ["Python", "Aprendizaje profundo", "Open3D", "Next.js"],
       },
       {
         title: "Sitio del laboratorio",
@@ -236,7 +236,7 @@ const en: typeof es = {
         place: "Institute of Geology, UNAM",
         bullets: [
           "Development of the bilingual institutional site and scientific software tools.",
-          "Collaboration on the PaleoVox ecosystem for taphonomic data augmentation.",
+          "QA testing of the PaleoVox backend for taphonomic data augmentation.",
         ],
       },
       {
@@ -289,7 +289,7 @@ const en: typeof es = {
       },
       {
         title: "Heart disease prediction",
-        role: "Data science · course project",
+        role: "Data science · individual course project",
         period: "2025",
         description:
           "Classification for heart disease diagnosis using the UCI clinical dataset (303 patients, 13 variables). Compared logistic regression, decision tree, random forest and XGBoost with GridSearchCV.",
@@ -306,19 +306,19 @@ const en: typeof es = {
       },
       {
         title: "PaleoVox",
-        role: "Collaborator",
+        role: "QA testing",
         period: "2026",
         description:
-          "Taphonomic data augmentation backend: converts meshes into voxels, applies damage (compaction, erosion, rotation, fracture) and reconstructs the geometry.",
+          "Taphonomic data augmentation backend: converts meshes into voxels, applies damage (compaction, erosion, rotation, fracture) and reconstructs the geometry. I contributed to the project's quality assurance (QA) testing.",
         stack: ["Python", "Open3D", "NumPy", "scikit-image"],
       },
       {
         title: "Paleo-CNN",
-        role: "Collaborator",
+        role: "Lead developer",
         period: "2026 — present",
         description:
-          "Classification of fossil remains from 3D meshes, using taphonomic data augmentation to offset the scarcity of specimens.",
-        stack: ["Python", "Deep learning", "Ozboneviz"],
+          "Classification of fossil remains from 3D meshes, using taphonomic data augmentation to offset the scarcity of specimens. Includes the dataset's browsable web catalog and the project's technical proposal; in development. Under the academic supervision of Dr. Jesús Alberto Díaz Cruz.",
+        stack: ["Python", "Deep learning", "Open3D", "Next.js"],
       },
       {
         title: "Laboratory website",

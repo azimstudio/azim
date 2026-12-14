@@ -54,7 +54,8 @@ Marca **AZIM** (Admin Zaid Ibáñez Martínez), dark-only, según el brandbook d
 - [x] Añadir LinkedIn en `contact.links`.
 - [x] Subir el CV a `public/cv/` y activar `contact.cv`.
 - [x] Confirmar fechas de la trayectoria con el CV.
-- [ ] Verificar el rol en cada proyecto (PaleoVox, Paleo-CNN, sitio del laboratorio).
+- [x] Verificar el rol en cada proyecto (PaleoVox, Paleo-CNN, sitio del laboratorio).
+- [ ] Confirmar el nombre definitivo de la unidad: hoy figura como "Laboratorio de Inteligencia Artificial en Paleontología"; posible cambio a UIAPAL.
 - [x] Publicar el CV sin teléfono.
 - [x] Renombrar GitHub `azim02cuco` → `azimstudio` y actualizar el enlace.
 - [ ] Dominio y correo: ver `docs/dominio-y-correo.md`.
