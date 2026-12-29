@@ -16,15 +16,23 @@ export function Header({ lang, t }: { lang: Locale; t: Dict }) {
       <div className="wrap header-inner">
         <a className="brand" href={`/${lang}`} aria-label={t.nav.home}>
           <Image
-            className="brand-icon"
-            src="/marca/assets/icono-az.svg"
-            width={32}
-            height={32}
-            alt=""
+            className="brand-logo brand-logo-dark"
+            src="/marca/assets/logo-azim.svg"
+            width={48}
+            height={50}
+            alt="AZIM"
             unoptimized
             priority
           />
-          <span className="brand-name">AZIM</span>
+          <Image
+            className="brand-logo brand-logo-light"
+            src="/marca/assets/logo-azim-claro.svg"
+            width={48}
+            height={50}
+            alt="AZIM"
+            unoptimized
+            priority
+          />
           <span className="status-dot" aria-hidden="true" />
         </a>
 

@@ -40,8 +40,8 @@ Marca **AZIM** (Admin Zaid Ibáñez Martínez), dark-only, según el brandbook d
 ## Manuales de marca
 
 - `/marca/index.html` — entrada al manual (redirige al brandbook).
-- `/marca/brandbook.html` y `/marca/brandbook.pdf` — brandbook v1.1: identidad, tipografía, componentes, temas, movimiento y aplicaciones.
-- `/marca/assets/` — logotipo AZIM, versión clara, icono AZ y ejemplo de Open Graph.
+- `/marca/brandbook.html` y `/marca/brandbook.pdf` — brandbook v1.2: identidad, tipografía, componentes, temas, movimiento y aplicaciones.
+- `/marca/assets/` — sigilo AZIM, versión clara, icono para favicon y ejemplo de Open Graph.
 
 ## Dónde editar
 

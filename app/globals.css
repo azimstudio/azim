@@ -133,18 +133,23 @@ a {
   gap: 10px;
 }
 
-.brand-mark {
-  width: 32px;
-  height: 32px;
+.brand-logo {
+  width: 48px;
+  height: auto;
   display: block;
   flex: 0 0 auto;
 }
 
-.brand-name {
-  font-family: var(--stack-display);
-  font-weight: 600;
-  font-size: 15px;
-  letter-spacing: -0.01em;
+.brand-logo-light {
+  display: none;
+}
+
+[data-theme="light"] .brand-logo-dark {
+  display: none;
+}
+
+[data-theme="light"] .brand-logo-light {
+  display: block;
 }
 
 .links {
