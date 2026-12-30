@@ -111,7 +111,7 @@ const es = {
         description:
           "Visualizador web de mallas 3D para fósiles con biblioteca digital integrada: carga, rotación, cortes y metadatos paleontológicos sin instalar software.",
         stack: ["Next.js", "React", "Three.js", "Supabase", "AWS S3"],
-        link: { label: "Ver repositorio", href: "https://github.com/PaleoVox/PaleoMesh" },
+        link: { label: "Ver sitio", href: "https://mesh.amarox.dev" },
       },
       {
         title: "Predicción de enfermedad cardíaca",
@@ -145,6 +145,7 @@ const es = {
         description:
           "Clasificación de restos fósiles a partir de mallas 3D, con aumento de datos tafonómico para compensar la escasez de especímenes. Incluye el catálogo web navegable del dataset y la propuesta técnica del proyecto; en desarrollo. Bajo la supervisión académica del Dr. Jesús Alberto Díaz Cruz.",
         stack: ["Python", "Aprendizaje profundo", "Open3D", "Next.js"],
+        link: { label: "Ver catálogo", href: "https://paleocnn.amarox.dev" },
       },
       {
         title: "Sitio del laboratorio",
@@ -285,7 +286,7 @@ const en: typeof es = {
         description:
           "Web viewer for 3D fossil meshes with an integrated digital library: load, rotate, slice and read paleontological metadata without installing software.",
         stack: ["Next.js", "React", "Three.js", "Supabase", "AWS S3"],
-        link: { label: "View repository", href: "https://github.com/PaleoVox/PaleoMesh" },
+        link: { label: "View site", href: "https://mesh.amarox.dev" },
       },
       {
         title: "Heart disease prediction",
@@ -319,6 +320,7 @@ const en: typeof es = {
         description:
           "Classification of fossil remains from 3D meshes, using taphonomic data augmentation to offset the scarcity of specimens. Includes the dataset's browsable web catalog and the project's technical proposal; in development. Under the academic supervision of Dr. Jesús Alberto Díaz Cruz.",
         stack: ["Python", "Deep learning", "Open3D", "Next.js"],
+        link: { label: "View catalog", href: "https://paleocnn.amarox.dev" },
       },
       {
         title: "Laboratory website",
