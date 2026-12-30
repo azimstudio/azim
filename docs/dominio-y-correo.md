@@ -6,7 +6,7 @@ Estado actual (todo gratis):
 |---|---|
 | Código | `github.com/azimstudio/azim` |
 | Sitio | `https://azimstudio.vercel.app/es` |
-| Correo | `zaidibanez@gmail.com` (personal) |
+| Correo | `zaidibanez@ciencias.unam.mx` (institucional) |
 | Costo | $0 |
 
 El dominio y el correo con marca quedan pendientes para cuando quieras gastar. Aquí están los pasos exactos para no perder el hilo.
@@ -66,15 +66,15 @@ El código ya lee esa variable; sin ella usa `https://azimstudio.vercel.app`.
 ## 5. Correo con Cloudflare Email Routing (gratis)
 
 1. Cloudflare → dominio → **Email → Email Routing → Enable**.
-2. **Destination addresses** → agrega `zaidibanez@gmail.com` → confirma el correo de verificación que llega a Gmail.
+2. **Destination addresses** → agrega `zaidibanez@ciencias.unam.mx` → confirma el correo de verificación que llega a tu correo.
 3. **Routing rules**:
-   - `azim@azimstudio.dev` → `zaidibanez@gmail.com`
-   - `contacto@azimstudio.dev` → `zaidibanez@gmail.com`
+   - `azim@azimstudio.dev` → `zaidibanez@ciencias.unam.mx`
+   - `contacto@azimstudio.dev` → `zaidibanez@ciencias.unam.mx`
 4. Opcional: activar *catch-all*.
 5. Cloudflare crea los MX y el SPF automáticamente. No los borres.
 6. Prueba desde otro correo a `azim@azimstudio.dev`.
 
-**Limitación:** Email Routing solo recibe y reenvía. Para *responder* como `azim@azimstudio.dev` hace falta un SMTP aparte (Zoho gratis, Brevo, Resend) o Google Workspace. Configúralo en Gmail → *Cuentas → Enviar como*.
+**Limitación:** Email Routing solo recibe y reenvía. Para *responder* como `azim@azimstudio.dev` hace falta un SMTP aparte (Zoho gratis, Brevo, Resend) o Google Workspace. Configúralo en tu cuenta de correo → *Cuentas → Enviar como*.
 
 ---
 
@@ -90,7 +90,7 @@ El código ya lee esa variable; sin ella usa `https://azimstudio.vercel.app`.
 
 | Momento | Costo |
 |---|---|
-| Hoy (Vercel + Gmail) | $0 |
+| Hoy (Vercel + correo institucional) | $0 |
 | Dominio con Student Pack | $0 el primer año |
 | Dominio en Cloudflare Registrar | ~$12–15 USD/año |
 | Email Routing | $0 |

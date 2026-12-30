@@ -35,6 +35,9 @@ const es = {
     ctaContact: "Contacto",
     location: "Ciudad de México",
     status: "UNAM · Instituto de Geología",
+    portraitAlt: "Retrato de Admin Zaid Ibáñez Martínez con iluminación cinematográfica",
+    portraitAltSecondary: "Admin Zaid Ibáñez Martínez recibiendo el reconocimiento de primer lugar en la 4.ª Reunión de Estudiantes del IGL.",
+    portraitLabel: "Galería",
   },
   about: {
     title: "Sobre mí",
@@ -47,14 +50,27 @@ const es = {
       { label: "Formación", value: "Licenciatura en Física, Facultad de Ciencias, UNAM · en curso" },
       { label: "Adscripción", value: "Instituto de Geología, UNAM" },
       { label: "Ubicación", value: "Ciudad de México" },
-      { label: "Correo", value: "zaidibanez@gmail.com" },
+      { label: "Correo", value: "zaidibanez@ciencias.unam.mx" },
       { label: "Idiomas", value: "Español nativo · Inglés B2 · Francés A2" },
     ],
   },
   timeline: {
     title: "Trayectoria",
-    lead: "Investigación, desarrollo y formación.",
+    lead: "Investigación, desarrollo, formación y reconocimientos.",
     items: [
+      {
+        period: "sep. 2026",
+        role: "1.er lugar · ponencia",
+        org: "4.ª Reunión de Estudiantes del IGL",
+        place: "Instituto de Geología, UNAM",
+        bullets: [
+          "Reconocimiento por la ponencia «Paleo-Mesh: un visualizador web de mallas 3D para fósiles con biblioteca digital integrada», en el área de Paleontología.",
+        ],
+        link: {
+          label: "Ver reconocimiento (PDF)",
+          href: "/reconocimiento/igl-2026-primer-lugar.pdf",
+        },
+      },
       {
         period: "2026 — presente",
         role: "Desarrollador · servicio social",
@@ -109,7 +125,7 @@ const es = {
         role: "Primer autor · full-stack",
         period: "2026",
         description:
-          "Visualizador web de mallas 3D para fósiles con biblioteca digital integrada: carga, rotación, cortes y metadatos paleontológicos sin instalar software.",
+          "Visualizador web de mallas 3D para fósiles con biblioteca digital integrada: carga, rotación, cortes y metadatos paleontológicos sin instalar software. Obtuvo el 1.er lugar en la presentación de ponencias del área de Paleontología de la 4.ª Reunión de Estudiantes del IGL (2026).",
         stack: ["Next.js", "React", "Three.js", "Supabase", "AWS S3"],
         link: { label: "Ver sitio", href: "https://mesh.amarox.dev" },
       },
@@ -143,9 +159,8 @@ const es = {
         role: "Desarrollo principal",
         period: "2026 — presente",
         description:
-          "Clasificación de restos fósiles a partir de mallas 3D, con aumento de datos tafonómico para compensar la escasez de especímenes. Incluye el catálogo web navegable del dataset y la propuesta técnica del proyecto; en desarrollo. Bajo la supervisión académica del Dr. Jesús Alberto Díaz Cruz.",
+          "Clasificación de restos fósiles a partir de mallas 3D, con aumento de datos tafonómico para compensar la escasez de especímenes. Incluye un catálogo web del dataset de uso interno y la propuesta técnica del proyecto; en desarrollo. Bajo la supervisión académica del Dr. Jesús Alberto Díaz Cruz.",
         stack: ["Python", "Aprendizaje profundo", "Open3D", "Next.js"],
-        link: { label: "Ver catálogo", href: "https://paleocnn.amarox.dev" },
       },
       {
         title: "Sitio del laboratorio",
@@ -172,7 +187,7 @@ const es = {
   contact: {
     title: "Contacto",
     lead: "¿Colaboramos? Escríbeme.",
-    email: "zaidibanez@gmail.com",
+    email: "zaidibanez@ciencias.unam.mx",
     location: "Ciudad de México",
     links: [
       { label: "GitHub", href: "https://github.com/azimstudio" },
@@ -210,6 +225,9 @@ const en: typeof es = {
     ctaContact: "Contact",
     location: "Mexico City",
     status: "UNAM · Institute of Geology",
+    portraitAlt: "Portrait of Admin Zaid Ibáñez Martínez with cinematic lighting",
+    portraitAltSecondary: "Admin Zaid Ibáñez Martínez receiving the first-place award at the 4th IGL Student Meeting.",
+    portraitLabel: "Gallery",
   },
   about: {
     title: "About",
@@ -222,14 +240,27 @@ const en: typeof es = {
       { label: "Education", value: "B.Sc. in Physics, School of Sciences, UNAM · in progress" },
       { label: "Affiliation", value: "Institute of Geology, UNAM" },
       { label: "Location", value: "Mexico City" },
-      { label: "Email", value: "zaidibanez@gmail.com" },
+      { label: "Email", value: "zaidibanez@ciencias.unam.mx" },
       { label: "Languages", value: "Spanish native · English B2 · French A2" },
     ],
   },
   timeline: {
     title: "Timeline",
-    lead: "Research, development and training.",
+    lead: "Research, development, training and awards.",
     items: [
+      {
+        period: "Sep 2026",
+        role: "1st place · presentation",
+        org: "4th IGL Student Meeting",
+        place: "Institute of Geology, UNAM",
+        bullets: [
+          "Award for the presentation “Paleo-Mesh: a web viewer for 3D fossil meshes with an integrated digital library”, in the Paleontology area.",
+        ],
+        link: {
+          label: "View recognition (PDF)",
+          href: "/reconocimiento/igl-2026-primer-lugar.pdf",
+        },
+      },
       {
         period: "2026 — present",
         role: "Developer · social service",
@@ -284,7 +315,7 @@ const en: typeof es = {
         role: "First author · full-stack",
         period: "2026",
         description:
-          "Web viewer for 3D fossil meshes with an integrated digital library: load, rotate, slice and read paleontological metadata without installing software.",
+          "Web viewer for 3D fossil meshes with an integrated digital library: load, rotate, slice and read paleontological metadata without installing software. Won first place in the Paleontology area presentation session at the 4th IGL Student Meeting (2026).",
         stack: ["Next.js", "React", "Three.js", "Supabase", "AWS S3"],
         link: { label: "View site", href: "https://mesh.amarox.dev" },
       },
@@ -318,9 +349,8 @@ const en: typeof es = {
         role: "Lead developer",
         period: "2026 — present",
         description:
-          "Classification of fossil remains from 3D meshes, using taphonomic data augmentation to offset the scarcity of specimens. Includes the dataset's browsable web catalog and the project's technical proposal; in development. Under the academic supervision of Dr. Jesús Alberto Díaz Cruz.",
+          "Classification of fossil remains from 3D meshes, using taphonomic data augmentation to offset the scarcity of specimens. Includes an internal web catalog of the dataset and the project's technical proposal; in development. Under the academic supervision of Dr. Jesús Alberto Díaz Cruz.",
         stack: ["Python", "Deep learning", "Open3D", "Next.js"],
-        link: { label: "View catalog", href: "https://paleocnn.amarox.dev" },
       },
       {
         title: "Laboratory website",
@@ -347,7 +377,7 @@ const en: typeof es = {
   contact: {
     title: "Contact",
     lead: "Shall we collaborate? Write to me.",
-    email: "zaidibanez@gmail.com",
+    email: "zaidibanez@ciencias.unam.mx",
     location: "Mexico City",
     links: [
       { label: "GitHub", href: "https://github.com/azimstudio" },

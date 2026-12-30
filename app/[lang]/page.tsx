@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { content, hasLocale } from "./content";
 import TypeLine from "./type-line";
 import DecodeText from "./decode-text";
+import HeroPortrait from "./hero-portrait";
 
 export default async function Page({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
@@ -44,29 +45,47 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
           <span />
           <span />
         </div>
-        <p className="eyebrow"><TypeLine text={`// ${t.hero.eyebrow}`} speed={16} delay={120} /></p>
-        <h1><TypeLine text={t.hero.name} speed={15} delay={420} /></h1>
-        <p className="role"><TypeLine text={t.hero.role} speed={18} delay={900} /></p>
-        <p className="tagline"><TypeLine text={t.hero.tagline} speed={20} delay={1450} caret /></p>
-        <p className="lead">{t.hero.lead}</p>
+        <div className="hero-grid">
+          <div className="hero-copy">
+            <p className="eyebrow"><TypeLine text={`// ${t.hero.eyebrow}`} speed={16} delay={120} /></p>
+            <h1><TypeLine text={t.hero.name} speed={15} delay={420} /></h1>
+            <p className="role"><TypeLine text={t.hero.role} speed={18} delay={900} /></p>
+            <p className="tagline"><TypeLine text={t.hero.tagline} speed={20} delay={1450} caret /></p>
+            <p className="lead">{t.hero.lead}</p>
 
-        <div className="hero-cta">
-          <a className="btn btn-primary" href="#projects">
-            {t.hero.ctaProjects}
-          </a>
-          <a className="btn btn-ghost" href="#contact">
-            {t.hero.ctaContact}
-          </a>
+            <div className="hero-cta">
+              <a className="btn btn-primary" href="#projects">
+                {t.hero.ctaProjects}
+              </a>
+              <a className="btn btn-ghost" href="#contact">
+                {t.hero.ctaContact}
+              </a>
+            </div>
+
+            <ul className="meta-line">
+              <li>{t.hero.location}</li>
+              <li>{t.hero.status}</li>
+            </ul>
+          </div>
+
+          <HeroPortrait
+            label={t.hero.portraitLabel}
+            slides={[
+              {
+                src: "/retrato/admin-zaid-cine.webp",
+                alt: t.hero.portraitAlt,
+              },
+              {
+                src: "/retrato/admin-zaid-premio.webp",
+                alt: t.hero.portraitAltSecondary,
+              },
+            ]}
+          />
         </div>
-
-        <ul className="meta-line">
-          <li>{t.hero.location}</li>
-          <li>{t.hero.status}</li>
-        </ul>
       </section>
 
       {/* About */}
-      <section id="about" aria-labelledby="about-title">
+      <section id="about" aria-labelledby="about-title" suppressHydrationWarning>
         <div className="section-head">
           <span className="section-num">[01]</span>
           <h2 id="about-title"><DecodeText text={t.about.title} /></h2>
@@ -90,7 +109,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       </section>
 
       {/* Timeline */}
-      <section id="timeline" aria-labelledby="timeline-title">
+      <section id="timeline" aria-labelledby="timeline-title" suppressHydrationWarning>
         <div className="section-head">
           <span className="section-num">[02]</span>
           <h2 id="timeline-title"><DecodeText text={t.timeline.title} /></h2>
@@ -109,13 +128,23 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
                   <li key={b}>{b}</li>
                 ))}
               </ul>
+              {"link" in item && item.link ? (
+                <a
+                  className="tl-link"
+                  href={item.link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {item.link.label} <span aria-hidden="true">↗</span>
+                </a>
+              ) : null}
             </li>
           ))}
         </ol>
       </section>
 
       {/* Projects */}
-      <section id="projects" aria-labelledby="projects-title">
+      <section id="projects" aria-labelledby="projects-title" suppressHydrationWarning>
         <div className="section-head">
           <span className="section-num">[03]</span>
           <h2 id="projects-title"><DecodeText text={t.projects.title} /></h2>
@@ -149,7 +178,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       </section>
 
       {/* Skills */}
-      <section id="skills" aria-labelledby="skills-title">
+      <section id="skills" aria-labelledby="skills-title" suppressHydrationWarning>
         <div className="section-head">
           <span className="section-num">[04]</span>
           <h2 id="skills-title"><DecodeText text={t.skills.title} /></h2>
@@ -170,7 +199,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       </section>
 
       {/* Contact */}
-      <section id="contact" aria-labelledby="contact-title">
+      <section id="contact" aria-labelledby="contact-title" suppressHydrationWarning>
         <div className="section-head">
           <span className="section-num">[05]</span>
           <h2 id="contact-title"><DecodeText text={t.contact.title} /></h2>
