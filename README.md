@@ -48,6 +48,7 @@ Marca **AZIM** (Admin Zaid Ibáñez Martínez), dark-only, según el brandbook d
 - Textos, proyectos, trayectoria y contacto: `app/[lang]/content.ts`.
 - Colores y tipografía: variables `:root` / `[data-theme]` en `app/globals.css`.
 - Metadata y dominio canónico: `generateMetadata` en `app/[lang]/layout.tsx`.
+- CV en español e inglés: `cv/cv.tex` y `cv/cv-en.tex`; los PDF se publican en `public/cv/`.
 
 ## Pendientes antes de publicar
 

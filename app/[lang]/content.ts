@@ -351,7 +351,7 @@ const en: typeof es = {
       { label: "GitHub", href: "https://github.com/azimstudio" },
       { label: "LinkedIn", href: "https://www.linkedin.com/in/zaid-iba%C3%B1ez-00a29b20b/" },
     ],
-    cv: { label: "Download CV", href: "/cv/admin-zaid-ibanez-cv.pdf" },
+    cv: { label: "Download CV", href: "/cv/admin-zaid-ibanez-cv-en.pdf" },
   },
   footer: "Admin Zaid Ibáñez Martínez",
 };
